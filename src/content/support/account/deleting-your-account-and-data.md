@@ -12,7 +12,7 @@ You can permanently remove your Helium account and all associated data at any ti
 
 Consider reviewing the following before proceeding:
 
-  * [Using Exports to Backup Data, Move Between Accounts](/support/import-export-and-backup/using-exports-to-backup-data-move-between-accounts/) — export a copy of your data first
+  * [Importing & Exporting Your Data](/support/import-export-and-backup/importing-and-exporting-your-data/) — export a copy of your data first
   * [How to Export Data to an iCal/ICS File](/support/sync-and-integration/how-to-export-data-to-an-icalics-file/) — export your schedule in a portable format
 
 ## Steps to Delete Your Account
@@ -26,7 +26,7 @@ Once confirmed, your data is removed from Helium's systems immediately, and any 
 
 ## Deleting All Events
 
-The Danger Zone also contains a **Delete All Events** option. This permanently removes every Event from your account without deleting your account itself. Assignments, classes (and their schedules), external calendars, and grades are not affected.
+The Danger Zone also contains a **Delete All Events** option. This permanently removes every Event from your account without deleting your account itself. Assignments, classes (and their schedules), External Calendars, and grades are not affected.
 
 To delete all Events: open [**Settings**](https://app.heliumedu.com/settings), expand **Danger Zone**, and click **Delete All Events**. Confirm in the dialog that appears.
 
