@@ -3,7 +3,7 @@ title: Setting Up and Managing Classes
 description: "Add classes, set meeting schedules, configure grading categories, and organize them by term — the foundation of how Helium tracks your academic life."
 category: classes
 publishedDate: 2026-05-19
-updatedDate: 2026-06-04
+updatedDate: 2026-07-25
 ---
 
 In Helium, your academic life is organized around **Class Groups** and **Classes**. A Class Group typically represents a term or semester, and the classes within it represent your individual classes. Setting up your classes correctly is what makes grades, assignments, and your recurring schedule all work together.
@@ -17,7 +17,7 @@ Before adding classes, you need at least one Class Group to hold them. Class Gro
   3. Fill in the group details:
      * **Title** — e.g., "Fall 2025" or "Spring 2026"
      * **From / To** — the start and end dates of the term
-     * **Hide this group's classes and assignments from the Planner** — check this to temporarily hide the entire group from your calendar without deleting anything
+     * **Hide this group's classes and assignments from the Planner and Resources** — check this to hide the entire group from your calendar and from the Resources page's class associations, without deleting anything
   4. Click **Save**
 
 ## Adding a Class
@@ -65,13 +65,13 @@ You can attach files (such as your syllabus or class packet) directly to a class
 
 ---
 
-## Helium Classic
+## Classic Helium
 
-In Helium Classic, classes work the same way conceptually. The key navigation differences are:
+In Classic Helium, classes work the same way conceptually. The key navigation differences are:
 
   * [**Classes**](https://www.heliumedu.com/planner/classes) is found under the Planner menu
   * To add or edit a class, click on it and then use the tabs (**Details**, **Schedule**, **Categories**, **Attachments**) — the same four tabs exist in Classic
   * The category weight field is labeled **Weight** (not "Weight (%)")
   * Class Groups are labeled by term and work identically
 
- __Helium Classic will remain available until July 31, 2026.__
+ __Classic Helium will shut down on August 5, 2026.__
