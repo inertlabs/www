@@ -25,8 +25,9 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const SUPPORT_URL_PATTERN = /^\/support\/([^/]+)\/([^/]+)\/?$/;
 
 function readSupportArticleDate(category: string, slug: string): string | null {
-  const filePath = path.resolve(__dirname, './src/content/support', category, `${slug}.md`);
-  if (!fs.existsSync(filePath)) return null;
+  const base = path.resolve(__dirname, './src/content/support', category, slug);
+  const filePath = ['.md', '.mdx'].map((ext) => `${base}${ext}`).find((candidate) => fs.existsSync(candidate));
+  if (!filePath) return null;
 
   const fileContent = fs.readFileSync(filePath, 'utf-8');
   const fmMatch = fileContent.match(/^---\r?\n([\s\S]*?)\r?\n---/);
@@ -68,8 +69,7 @@ export default defineConfig({
       '/support/import-export-and-backup/printing-and-exporting-to-pdf-or-csv',
     '/support/reminders-and-notifications/push-or-email-reminders-not-working':
       '/support/reminders-and-notifications/push-notifications-or-email-reminders-not-working',
-    // Helium Classic (legacy frontend) shutdown 2026-08-01 — preserve
-    // bookmarked routes by mapping them to their app.heliumedu.com equivalents.
+    // Legacy aliases
     '/login': 'https://app.heliumedu.com/signin',
     '/register': 'https://app.heliumedu.com/signup',
     '/settings': 'https://app.heliumedu.com/settings',
