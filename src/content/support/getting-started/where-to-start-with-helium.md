@@ -3,7 +3,7 @@ title: Where to Start with Helium
 description: "Set up Helium for a new term step by step, or import a whole syllabus at once with an AI-assisted prompt — two ways to get started."
 category: getting-started
 publishedDate: 2026-05-19
-updatedDate: 2026-05-19
+updatedDate: 2026-09-25
 ---
 
 There are two ways to set up Helium for a new term. Pick whichever fits how you like to work — both end with the same well-organized planner.
@@ -21,8 +21,8 @@ Each step below has a one-line summary and a link to the full article in the rel
   2. **Add a Class Group for your term.** In Helium, your academic life is organized around **Class Groups** (e.g., "Fall 2026") and **Classes** within them. Open [**Classes**](https://app.heliumedu.com/classes), add a group, and set its start and end dates — see [Setting Up and Managing Classes](/support/classes/setting-up-and-managing-classes/).
   3. **Add your first class and its schedule.** Inside the group, add a class with a title, color, and weekly meeting times — the same article also covers the **Details** and **Schedule** tabs.
   4. **Set up grading categories.** Needed only if your syllabus uses weights (e.g., Homework 20%, Exams 50%, Participation 30%) — see [Setting Up Weighted Grading & Assignment Categories](/support/grades-and-progress/setting-up-weighted-grading-assignment-categories/).
-  5. **Add an assignment and a reminder.** Open the [**Planner**](https://app.heliumedu.com/planner), add an assignment to the class, and attach a push or email reminder — see [Setting Up and Managing Reminders](/support/reminders-and-notifications/setting-up-and-managing-reminders/).
-  6. **Pick the Planner view that suits you.** Month, Week, Day, Agenda, or Todos — set the one you want as your default in [**Settings → Preferences**](https://app.heliumedu.com/settings/preferences). See [Planner Views, and Changing Your Default](/support/calendar-and-schedule/planner-views-and-changing-your-default/).
+  5. **Add an assignment and a reminder.** Open the [**Planner**](https://app.heliumedu.com/planner), add an assignment to the class, and attach a push or email reminder — see [Setting Up and Managing Reminders](/support/reminders-and-notifications/setting-up-and-managing-reminders/). Assignments belong to a class, so steps 2 and 3 have to come first — with no classes, Planner items can only be created as Events.
+  6. **Pick the Planner view that suits you.** Month, Week, 3-Day, Day, Agenda, or Todos — set the one you want as your default in [**Settings → Preferences**](https://app.heliumedu.com/settings/preferences). See [Planner Views, and Changing Your Default](/support/calendar-and-schedule/planner-views-and-changing-your-default/).
 
 That's the minimum to get a usable term in Helium. Bring outside calendars in with **External Calendars**, or send Helium out to other apps with **Feeds** — see [Sync & Integration](/support/sync-and-integration/) when you're ready.
 
@@ -55,7 +55,7 @@ Before doing anything:
 2. Find the section titled "Bulk import via /importexport/import/" and read it in its entirety. This section is the source of truth for what the bulk endpoint accepts — its request example, every field's purpose and format, and its constraints. This is the ONLY import mechanism you will use.
    The same docs page also documents per-entity API routes (GET/POST/PUT for course_groups, courses, course_schedules, homework, and so on, grouped under planner.* tags further down the page). These are useful as REFERENCE for what each entity's fields look like. They are NOT an import path. Do not generate a sequence of API calls against them, do not assume the user will run any HTTP requests, and do not let a per-entity request example mislead you about how the import works.
 3. The docs are long and may be truncated, paginated, or summarized in your view — if any of the sections named above are not fully present, fetch the rest before continuing. A partial read is worse than no read; it produces output that looks plausible but isn't valid.
-4. Read the section titled "Vocabulary (wire format vs. user-facing terms)" in full. The wire-format names you must use in the JSON (course_group, homework, material, and so on) do not match the words a syllabus uses. Map syllabus language to wire-format keys via this table before generating.
+4. Read the section titled "Vocabulary (wire format vs. user-facing terms)" in full. The wire-format names you must use in the JSON (course_group, homework, resource, and so on) do not match the words a syllabus uses. Map syllabus language to wire-format keys via this table before generating.
 5. Do not rely on prior knowledge of Helium. Confirm every field name, encoding, and relationship against the docs you just read.
 
 After reading the sections above in full, tell the user you're ready and ask them to attach their source material — course syllabi, or an `.ics` file exported from another app. They can include every class for the term in a single conversation; you do not need them one at a time. An `.ics` file is source material to convert, not a file to upload as-is in this workflow: read its entries and fold them into the JSON you produce, and use the interview below to fill in what an `.ics` cannot carry — grading categories and weights, meeting schedules, and credits.
