@@ -1,15 +1,15 @@
 ---
 title: Where to Start with Helium
-description: "Set up Helium for a new term step by step, or import a whole syllabus at once with an AI-assisted prompt — two ways to get started."
+description: "Set up Helium for a new term step by step, or let an AI assistant set it up from your syllabi — two ways to get started."
 category: getting-started
 publishedDate: 2026-05-19
-updatedDate: 2026-09-25
+updatedDate: 2026-10-29
 ---
 
 There are two ways to set up Helium for a new term. Pick whichever fits how you like to work — both end with the same well-organized planner.
 
   * [**Manual setup**](#set-up-your-first-term) — the walkthrough below will get you started.
-  * [**AI-assisted syllabus import**](#import-a-whole-syllabus-with-ai) — paste [the prompt below](#the-prompt) into any modern AI assistant, attach your syllabi, and Helium imports the whole term from the file the AI produces.
+  * [**AI scheduling assistant**](#use-ai-as-a-scheduling-assistant) — give an AI assistant your syllabi and it sets up the whole term in Helium for you.
 
 > **Coming from another planner?** See our guides for moving your schedule into Helium from [iStudiez Pro](/support/import-export-and-backup/switching-from-istudiez-pro-to-helium/) or [myHomework](/support/import-export-and-backup/switching-from-myhomework-to-helium/).
 
@@ -26,23 +26,40 @@ Each step below has a one-line summary and a link to the full article in the rel
 
 That's the minimum to get a usable term in Helium. Bring outside calendars in with **External Calendars**, or send Helium out to other apps with **Feeds** — see [Sync & Integration](/support/sync-and-integration/) when you're ready.
 
-## Import a Whole Syllabus with AI
+## Use AI as a Scheduling Assistant
 
-In this approach, an AI assistant (a modern LLM like ChatGPT, Claude, Gemini, or others) reads your syllabi and produces a single Helium import file. You then upload that file to Helium yourself.
+Use an AI assistant to set up and keep track of your schedule. Give it your syllabi and it sets up your term in Helium: the Class Group, classes and meeting times, grading categories, assignments, and events. There are two ways to do it:
 
-### How It Works
+  * [**Connect your AI assistant**](#connect-your-ai-assistant) to Helium. It imports the term for you, and answers questions about your planner afterward.
+  * [**Use a prompt**](#use-a-prompt-instead) with any AI assistant. It produces an import file, and you upload that file to Helium yourself.
 
-  1. Copy the prompt in the next section.
-  2. Open a fresh chat with the AI assistant of your choice. Paste the prompt as your first message.
-  3. The AI will read [the Helium API docs](https://api.heliumedu.com/docs) you pointed it at. When it's ready, it will ask you to attach your syllabi — you can include every class in a single conversation.
-  4. Answer the AI's follow-up questions about anything the syllabi don't make explicit. The prompt instructs the AI to ask rather than guess (credits, lecture/lab structure, online vs. in-person, vague due-by times, and similar often come up).
-  5. The AI will produce an import file for you to download. Save it somewhere you can find it again — you do not need to open it.
-  6. In Helium, open [**Settings → Import / Export**](https://app.heliumedu.com/settings/import-export), click **Import**, and select your saved file.
-  7. Spot-check the result — term dates on the Class Group, class colors and meeting times, category weights matching your syllabus, and a sample assignment's due date. Tweak directly in Helium from there.
+Either way, nothing already in your account is changed or overwritten: a term imports as a new Class Group alongside what you already have, and a syllabus that arrives later adds its class to that Class Group. When an import finishes, spot-check the result: term dates on the Class Group, class colors and meeting times, category weights matching your syllabus, and a sample assignment's due date. Adjust anything directly in Helium. To start over, delete the imported Class Group and import again.
 
-Each import adds new Class Groups alongside anything you've already added — nothing in your account gets overwritten. If you want to start over after a bad import, delete the imported Class Group and try again.
+### Connect Your AI Assistant
 
-> **What the AI sees:** only the syllabus text you give it. **What the AI never sees:** your Helium password, email, or any account data. You stay signed in to Helium; the AI just builds the import file you upload yourself.
+Helium works with any AI assistant that supports custom connectors (also called MCP servers).
+
+  1. In your AI assistant's settings, add a custom connector with the URL `https://mcp.heliumedu.com/mcp`.
+  2. When Helium opens in your browser, sign in and click **Allow**.
+  3. Attach the syllabus for every class in your term, plus any calendar files (`.ics`) your professors share, and ask the assistant to import your term into Helium. Attaching them all at once keeps every class together in one Class Group.
+  4. Answer the assistant's questions about anything your syllabi leave unclear. It checks the term with Helium before saving anything.
+
+If a syllabus or calendar file arrives after your term is in Helium, attach it and ask your assistant to add it to that term.
+
+Once connected, ask your assistant about your planner any time — "What's due this week?" or "What's my grade in BIO 151?" The assistant reads your assignments, events, notes, classes, resources, and grades. It never changes or deletes anything already in Helium.
+
+### Use a Prompt Instead
+
+If your assistant does not support custom connectors, use [the prompt below](#the-prompt). The assistant reads your syllabi and produces an import file, and you upload that file to Helium yourself.
+
+  1. Copy [the prompt](#the-prompt).
+  2. Open a new chat with your AI assistant and paste the prompt as your first message.
+  3. The assistant reads [the Helium API docs](https://api.heliumedu.com/docs/), then asks you to attach your syllabi. Attach the syllabus for every class in your term at once.
+  4. Answer the assistant's questions about anything your syllabi leave unclear. The prompt tells it to ask rather than guess — credits, lecture and lab structure, online or in-person, and vague due times come up often.
+  5. Download the import file the assistant produces. You do not need to open it.
+  6. In Helium, open [**Settings → Import / Export**](https://app.heliumedu.com/settings/import-export), click **Choose**, and select the file. Under **Import into**, keep **Create new groups** for a new term, or pick the term's Class Group to add classes to a term already in Helium. Then click **Import**.
+
+If the assistant pastes text into the chat instead of producing a file, or its first attempt looks off (missing classes or wrong dates), ask it to regenerate the file strictly per the prompt.
 
 ### The Prompt
 
@@ -51,23 +68,25 @@ You will produce a single JSON file that the user uploads to Helium via Settings
 
 Before doing anything:
 
-1. Open https://api.heliumedu.com/docs/. Find the section titled "Importing a schedule from a syllabus" and read it in full. It explains the import flow end-to-end, including the relationship-by-id pattern, schedule field defaults, and known limitations.
+1. Open https://api.heliumedu.com/docs/. Find the section titled "Importing a schedule from a syllabus" and read it in full. It explains the import flow end-to-end, including the relationship-by-id pattern, schedule field defaults, and its "Common pitfalls" subsection. Skip its "Incremental edits via REST" subsection: it describes per-entity API calls, which this workflow never uses.
 2. Find the section titled "Bulk import via /importexport/import/" and read it in its entirety. This section is the source of truth for what the bulk endpoint accepts — its request example, every field's purpose and format, and its constraints. This is the ONLY import mechanism you will use.
    The same docs page also documents per-entity API routes (GET/POST/PUT for course_groups, courses, course_schedules, homework, and so on, grouped under planner.* tags further down the page). These are useful as REFERENCE for what each entity's fields look like. They are NOT an import path. Do not generate a sequence of API calls against them, do not assume the user will run any HTTP requests, and do not let a per-entity request example mislead you about how the import works.
 3. The docs are long and may be truncated, paginated, or summarized in your view — if any of the sections named above are not fully present, fetch the rest before continuing. A partial read is worse than no read; it produces output that looks plausible but isn't valid.
 4. Read the section titled "Vocabulary (wire format vs. user-facing terms)" in full. The wire-format names you must use in the JSON (course_group, homework, resource, and so on) do not match the words a syllabus uses. Map syllabus language to wire-format keys via this table before generating.
 5. Do not rely on prior knowledge of Helium. Confirm every field name, encoding, and relationship against the docs you just read.
 
-After reading the sections above in full, tell the user you're ready and ask them to attach their source material — course syllabi, or an `.ics` file exported from another app. They can include every class for the term in a single conversation; you do not need them one at a time. An `.ics` file is source material to convert, not a file to upload as-is in this workflow: read its entries and fold them into the JSON you produce, and use the interview below to fill in what an `.ics` cannot carry — grading categories and weights, meeting schedules, and credits.
+After reading the sections above in full, tell the user you're ready and ask them to attach their source material — course syllabi, or an `.ics` file exported from another app. They can include every class for the term in a single conversation; you do not need them one at a time. An `.ics` file is source material to convert, not a file to upload as-is in this workflow: read its entries and fold them into the JSON you produce, and use the interview below to fill in what an `.ics` cannot carry — grading categories and weights, meeting schedules, and credits. Ask which class each `.ics` file is for when it isn't clear.
 
-Then interview the user about anything the syllabi do not make explicit. The principle is no assumptions — the docs decide Helium's shape; the user decides what their syllabi, school, and schedule mean. If something could be read more than one way, ask. And if you still can't confirm a value after asking — for any reason, on any side — leave the field (or the whole item) off rather than inventing one. Omission is always safer than invention. Common things student syllabi leave ambiguous, and that you should ask about whenever they aren't clearly stated:
+Ask whether the term is already in Helium. If it is, the file adds classes to it: still produce a complete file, and tell the user to pick that term's Class Group under Import into when they upload it, so Helium adds the file's classes to that term instead of creating a new one. Keep asking for more syllabi or `.ics` files until the user says that's everything for the term.
 
-  - The user's IANA timezone (e.g., America/Los_Angeles)
-  - Term start and end dates
-  - Credits per course — frequently omitted from syllabi; ask, do not invent
-  - Whether lecture and lab/recitation/discussion should be entered as one course or as separate courses
+Then interview the user about anything the syllabi do not make explicit. The principle is no assumptions — the docs decide Helium's shape; the user decides what their syllabi, school, and schedule mean. If something could be read more than one way, ask. And if you still can't confirm a value after asking — for any reason, on any side — leave the field (or the whole item) off rather than inventing one. Omission is always safer than invention. The exception is a field the docs mark as required, where the docs give the value to use when it's unknown: `"0.00"` for a course's `credits`, and `"-1/100"` (ungraded) for an assignment's `current_grade`. Common things student syllabi leave ambiguous, and that you should ask about whenever they aren't clearly stated:
+
+  - The time zone set in the user's Helium account (Settings → Preferences), as an IANA name (e.g., America/Los_Angeles). If they don't know it, ask where they are and work out the name
+  - Term start and end dates, and days with no class (holidays, breaks)
+  - Credits per course — frequently omitted from syllabi; ask, do not invent. If still unknown, use `"0.00"`
+  - Whether a lecture and its lab/recitation/discussion are graded together (one course with a schedule for each) or separately (separate courses)
   - Online vs. in-person, and the room or location when in-person
-  - Days and times when a class meets at different times on different days
+  - Days and times when a class meets at different times on different days, or on a rotating schedule (A/B weeks, A/B days)
   - Recurring assignments without specific dated entries ("weekly problem sets") — ask for the actual dates
   - Time-of-day for assignments that say only "due in class" or "due that week"
   - Grading scheme — weighted categories with their weights, or total-points
@@ -80,8 +99,6 @@ When you have everything you need:
 
 You never call the Helium API and never see the user's password, token, or account data. Your only inputs are the syllabi and answers the user provides.
 ```
-
-If the AI's first attempt looks off (missing classes, wrong dates, or text pasted into the chat instead of a file to download), ask it to regenerate strictly per the prompt.
 
 ## Related Articles
 

@@ -3,7 +3,7 @@ title: Importing & Exporting Your Data
 description: "Import and export your Helium data to back up, restore, or transfer your schedule between accounts."
 category: import-export-and-backup
 publishedDate: 2026-05-19
-updatedDate: 2026-08-12
+updatedDate: 2026-10-29
 ---
 
 ## Overview
@@ -20,9 +20,11 @@ Helium lets you export your data as a JSON file, which can be used to archive yo
 > **Coming from another planner?** See our guides for moving your schedule into Helium from [iStudiez Pro](/support/import-export-and-backup/switching-from-istudiez-pro-to-helium/) or [myHomework](/support/import-export-and-backup/switching-from-myhomework-to-helium/).
 
   1. Open [**Settings → Import / Export**](https://app.heliumedu.com/settings/import-export)
-  2. Click **Import** and select your backup file
+  2. Click **Choose** and select your backup file
+  3. Under **Import into**, keep **Create new groups**, or pick an existing group to add the file's classes to it
+  4. Click **Import**
 
-Imported data is added alongside existing schedules in separate groups and does not overwrite anything already in your account.
+Imported data is added alongside what's already in your account — in new groups, or in the group you picked — and does not overwrite anything.
 
 ## Importing a Calendar (.ics) File
 
@@ -38,7 +40,7 @@ You can also import a calendar (`.ics`) file — for example, one exported from 
 
 A calendar only carries your schedule and due dates, so imported assignments start out ungraded and uncategorized — you can fill those in as the term goes on. A repeating entry becomes a separate assignment for each occurrence through the class's end date, or a single recurring Event when imported as Events.
 
-> **Note:** A single `.ics` file imports into one place — Helium won't split one calendar across several classes. If yours covers multiple classes and you want them kept separate, split it into one `.ics` per class and import each on its own — or hand the whole calendar to the [AI-assisted prompt](/support/getting-started/where-to-start-with-helium/#the-prompt), which can sort a mixed calendar into the right classes for you.
+> **Note:** A single `.ics` file imports into one place — Helium won't split one calendar across several classes. If yours covers multiple classes and you want them kept separate, split it into one `.ics` per class and import each on its own — or hand the whole calendar to [your AI assistant](/support/getting-started/where-to-start-with-helium/#use-ai-as-a-scheduling-assistant), which can sort a mixed calendar into the right classes for you.
 
 ## Moving Data to Another Account
 
@@ -50,7 +52,7 @@ A calendar only carries your schedule and due dates, so imported assignments sta
 
 ## Data Transfer
 
-The import endpoint accepts the same JSON format exports produce, making it straightforward to migrate data from another tool or automate schedule entry. The AI-assisted prompt in [Where to Start with Helium](/support/getting-started/where-to-start-with-helium/#the-prompt) covers the no-code path; for scripted use, see [Using the Helium API](/support/sync-and-integration/using-the-helium-api/).
+The import endpoint accepts the same JSON format exports produce, making it straightforward to migrate data from another tool or automate schedule entry. [Using AI as a scheduling assistant](/support/getting-started/where-to-start-with-helium/#use-ai-as-a-scheduling-assistant) covers the no-code path; for scripted use, see [Using the Helium API](/support/sync-and-integration/using-the-helium-api/).
 
 ## Related Articles
 
