@@ -3,7 +3,7 @@ title: Why Items Aren't Showing on the Planner
 description: "Troubleshoot missing assignments, events, class schedules, and External Calendars on your Helium Planner — common causes and fixes."
 category: calendar-and-schedule
 publishedDate: 2026-05-19
-updatedDate: 2026-09-25
+updatedDate: 2026-11-29
 ---
 
 If something isn't appearing on your Planner, one of the causes below is usually responsible. The first three apply to anything that can show on the Planner; the later sections cover what's specific to each item type.
@@ -14,9 +14,11 @@ If something isn't appearing on your Planner, one of the causes below is usually
 
 The Planner has filter options that control what's displayed. A highlighted filter indicator means filters are currently active. If **Remember filter selections** is enabled in [**Settings → Preferences**](https://app.heliumedu.com/settings/preferences), filters from a previous session may still be in effect. Verify that the type of item you're looking for (Assignments, Class Schedules, Events, or External Calendars) is selected in the **Types** section.
 
+The **Status** filters apply only to assignments.
+
 ### Hidden Class Group
 
-A hidden Class Group hides all of its class schedules and assignments. In [**Classes**](https://app.heliumedu.com/classes), a hidden group shows a closed eye icon — click it to make the group visible again.
+A hidden Class Group hides all of its class schedules and assignments. In [**Classes**](https://app.heliumedu.com/classes), a hidden group shows a closed eye icon. To show it again, edit the group and uncheck **Hide this group's classes and assignments from the Planner and Resources**.
 
 ### Wrong View
 
@@ -26,7 +28,7 @@ The **Todos** view displays only Assignments. Events, Class Schedules, and Exter
 
 ### Date Range
 
-Assignments are tied to the start and end date range of their class. An assignment scheduled outside its class's date range still appears on calendar views but does not appear in the **Todos** view. Verify the class's date range in [**Classes**](https://app.heliumedu.com/classes).
+The **Todos** view covers the dates of your groups. An assignment dated outside all of them still appears on calendar views but not in **Todos**. Check your groups' dates in [**Classes**](https://app.heliumedu.com/classes).
 
 ## Class Schedules
 
@@ -44,19 +46,19 @@ Class Schedules are generated only for dates within the class's start and end da
 
 Each external calendar has a **Show on calendar** toggle. If it's off, the calendar won't appear on the Planner. Find your calendar in [**Settings → External Calendars**](https://app.heliumedu.com/settings/external-calendars) and make sure the toggle is on.
 
-If the toggle keeps turning itself off, something is likely wrong with the iCal feed itself — Helium automatically disables a calendar when it encounters recurring errors with the URL source.
+If the toggle keeps turning itself off, something is likely wrong with the calendar itself — Helium automatically disables a calendar when it encounters recurring errors with the URL source.
 
 ### URL Changed
 
-Some services rotate or invalidate feed URLs after account changes (changing your password, switching accounts, adjusting privacy settings). If a feed suddenly stops working, check the source URL to see if it's changed, and update it in [**Settings → External Calendars**](https://app.heliumedu.com/settings/external-calendars).
+Some services rotate or invalidate calendar URLs after account changes (changing your password, switching accounts, adjusting privacy settings). If a calendar suddenly stops working, check the source URL to see if it's changed, and update it in [**Settings → External Calendars**](https://app.heliumedu.com/settings/external-calendars).
 
 ### Refresh Delay
 
-Helium refreshes External Calendars on a periodic basis. If the source calendar updates slowly or its provider caches the feed, changes may take time to appear.
+Helium refreshes External Calendars on a periodic basis. If the source calendar updates slowly or its provider caches it, changes may take time to appear.
 
 ## Related Articles
 
   * [Planner Views, and Changing Your Default](/support/calendar-and-schedule/planner-views-and-changing-your-default/)
   * [Class Meeting Schedules](/support/classes/class-meeting-schedules/)
   * [Setting Up and Managing Classes](/support/classes/setting-up-and-managing-classes/)
-  * [How to Sync Google, Apple, or Other Calendars in to Helium Using External Calendars](/support/sync-and-integration/how-to-sync-google-apple-or-other-calendars-into-helium-using-external-calendars/)
+  * [How to Sync Google, Apple, or Other Calendars into Helium Using External Calendars](/support/sync-and-integration/how-to-sync-google-apple-or-other-calendars-into-helium-using-external-calendars/)

@@ -3,20 +3,17 @@ title: How to Export Data to an iCal/ICS File
 description: "Download your Helium schedule as an iCal/ICS file for a one-time import into another calendar — separate from continuous feed sync."
 category: sync-and-integration
 publishedDate: 2026-05-19
-updatedDate: 2026-05-19
+updatedDate: 2026-11-30
 ---
 
 ## Overview
 
-You can export Helium calendar data to iCal/ICS format for a one-time import into another calendar application. This uses the same Feeds feature that enables continuous sync — the difference is simply whether you paste the URL into a calendar app for ongoing updates, or open it in a browser to download a one-time snapshot.
+You can download your Helium calendar as an iCal/ICS file for a one-time import into another calendar app.
 
-> **Tip:** If you'd rather keep your schedule continuously in sync with another calendar app, paste the feed URL directly into that app (Google Calendar, Apple Calendar, Outlook, etc.) instead of a browser. See [How to Sync Helium out to Google, Apple, or Other Calendars Using Feeds](/support/sync-and-integration/how-to-sync-helium-out-to-google-apple-or-other-calendars-using-feeds/) for more details.
+> **Note:** A downloaded file is a snapshot and won't update. To keep another calendar app continuously in sync with Helium, use Feeds instead. See [How to Sync Helium out to Google, Apple, or Other Calendars Using Feeds](/support/sync-and-integration/how-to-sync-helium-out-to-google-apple-or-other-calendars-using-feeds/).
 
 ## Steps
 
-  1. Open [**Settings → Feeds**](https://app.heliumedu.com/settings/feeds)
-  2. If Feeds are not yet enabled, click **Enable**
-  3. Helium displays individual feed URLs for Assignments, Class Schedules, and Events
-  4. Click **Copy** next to the feed you want to export
-  5. Paste the copied URL into your browser's address bar and press **Enter** — this will download the `.ics` file
-  6. If you don't want or need ongoing synchronization, click **Disable** once you're done to disable **Feeds**
+  1. Open [**Settings → Import/Export**](https://app.heliumedu.com/settings/import-export)
+  2. Under **Export as**, pick a calendar under **Calendar (.ics)**: **Everything**, or just **Assignments**, **Class Schedules**, or **Events**
+  3. Click **Export** to download the `.ics` file

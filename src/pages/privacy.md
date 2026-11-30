@@ -3,9 +3,9 @@ title: 'Privacy Policy'
 layout: '~/layouts/MarkdownLayout.astro'
 ---
 
-_Last updated October 29, 2026_
+_Last updated November 29, 2026_
 
-This Privacy Policy describes how Helium Edu ("Helium," "we," "us," or "our") collects, uses, and shares information when you use our website, mobile applications, and related services (collectively, the "Services").
+This Privacy Policy describes how Inert Labs, LLC ("Inert Labs," "we," "us," or "our") collects, uses, and shares information when you use Helium, including our website, mobile applications, and related services (collectively, the "Services").
 
 Your use of the Services is also governed by our [Terms of Service](/terms/).
 
@@ -13,7 +13,7 @@ Your use of the Services is also governed by our [Terms of Service](/terms/).
 
 **Information You Provide:** Account information (such as username, email, and password), time zone, planner content (such as classes, assignments, grades, events, notes, reminders, and attachments), and external calendar URLs you choose to import.
 
-**Information Collected Automatically:** Device and app information, push-notification device tokens/identifiers, usage analytics, and crash/error reports used to troubleshoot and improve the Services.
+**Information Collected Automatically:** Device and app information, push-notification device tokens/identifiers, usage analytics, and crash/error reports used to troubleshoot and improve the Services. Usage analytics are linked to an internal account number, never your name or email address.
 
 **Third-Party Login:** If you sign in with Google, Apple, or Microsoft, we receive your verified email address and a provider identifier needed to authenticate your account. We do not receive your third-party password.
 
@@ -29,11 +29,11 @@ We do not sell your personal information. We share information only with:
 - **Legal authorities** when required by law or to protect rights, safety, and security
 - **Business transfers** if we are involved in a merger, acquisition, financing, or sale of assets
 - **Authorized personnel** who may access account data on a need-to-know basis for purposes of operating and maintaining the Services, providing customer support, or as required by law
-- **Connected apps you authorize**. With your permission, a connected app can read your account email and settings, assignments, events, notes, classes (including teacher names and email addresses), resources, and grades, and can add new terms and classes to your planner. The app keeps this access until you revoke it. Its own privacy policy governs what it does with the information it receives.
+- **Connected apps you authorize**. With your permission, a connected app can read your account email and settings and your planner data, including grades and teacher contact info, and can add new terms and classes to your planner. It can read your notes only if you also allow that. The app keeps this access until you revoke it. Its own privacy policy governs what it does with the information it receives.
 
-Helium is open source — our code is publicly available at [github.com/HeliumEdu](https://github.com/HeliumEdu).
+Helium is open source. Our code is publicly available at [github.com/inertlabs](https://github.com/inertlabs).
 
-When you enable private calendar feeds, your calendar data becomes accessible to anyone with the unique feed URL. Treat these URLs as confidential.
+When you enable private calendar feeds, your calendar data (events, class schedules, and assignments with their details, such as completion and grades) becomes accessible to anyone with the unique feed URL. Treat these URLs as confidential.
 
 ## 4. Data Storage and Security
 
@@ -41,11 +41,11 @@ Your data is stored and processed on servers in the United States. We use reason
 
 ## 5. Data Retention
 
-We retain account data while your account is active. Accounts that are not verified are automatically deleted after a limited period (currently 7 days). If you delete your account, associated account data is removed within 30 days. Accounts that have been inactive for two (2) years may be deleted after advance notice by email. We will attempt to notify you at the email address on file before any such deletion.
+We retain account data while your account is active. Accounts that are not verified are automatically deleted after a limited period (currently 7 days). If you delete your account, associated account data is removed within 30 days. Accounts that have been inactive for two years may be deleted after we notify you at the email address on file.
 
 ## 6. Your Rights and Choices
 
-You may access, export, or delete your data through the Services. You can revoke every connected app's access at any time by changing your Helium password. You can disable push notifications in your device settings and manage optional communications using available in-product settings or unsubscribe links.
+You may access, export, or delete your data through the Services. You can revoke a connected app's access at any time from Settings in the Helium app. Changing your Helium password revokes your API token; connected apps keep their access until you revoke them. You can disable push notifications in your device settings and manage optional communications using available in-product settings or unsubscribe links.
 
 ## 7. Cookies and Local Storage
 

@@ -11,6 +11,7 @@
     "dev": "astro dev",
     "start": "astro dev",
     "build": "astro build",
+    "preview": "astro preview",
     "build-og-image": "./scripts/build-og-image.sh"
   },
   "dependencies": {
@@ -29,6 +30,7 @@
     "@astrojs/mdx": "^4.3.14",
     "@astrojs/tailwind": "^5.1.5",
     "@iconify-json/tabler": "^1.2.34",
+    "@pagefind/component-ui": "^1.5.2",
     "@tailwindcss/typography": "^0.5.19",
     "@types/js-yaml": "^4.0.9",
     "@types/lodash.merge": "^4.6.9",

@@ -22,8 +22,8 @@
 
 # Helium Landing Site
 
-[![Build](https://img.shields.io/github/actions/workflow/status/HeliumEdu/www/build.yml)](https://github.com/HeliumEdu/www/actions/workflows/build.yml)
-![GitHub License](https://img.shields.io/github/license/heliumedu/www)
+[![Build](https://img.shields.io/github/actions/workflow/status/inertlabs/www/build.yml)](https://github.com/inertlabs/www/actions/workflows/build.yml)
+![GitHub License](https://img.shields.io/github/license/inertlabs/www)
 
 The marketing site for Helium - Student Planner, including the [Support Portal](https://www.heliumedu.com/support). Knowledge base articles live as Astro content collection entries in `src/content/support/<category>/<slug>.md`; the "Submit a Ticket" flow at `/support/submit` is an owned form that POSTs to the `platform` API.
 
@@ -38,8 +38,7 @@ The site is built with [Astro](https://astro.build) on the [AstroWind](https://g
 To install dependencies and start the dev server, execute:
 
 ```sh
-npm install
-npm run dev
+make run-devserver
 ```
 
 The dev server is available at http://localhost:4321.
@@ -47,9 +46,9 @@ The dev server is available at http://localhost:4321.
 To build a production version of the site, execute:
 
 ```sh
-npm run build
+make build
 ```
 
 ### Deployment
 
-Pushes to `main` will redeploy the landing site. The site is served from S3 (`heliumedu.www.static`) behind CloudFront. Infrastructure is defined in the [`infra` repo's `global` workspace](https://github.com/HeliumEdu/infra/tree/main/terraform/environments/global).
+Pushes to `main` will redeploy the landing site. The site is served from S3 (`heliumedu.www.static`) behind CloudFront. Infrastructure is defined in the [`infra` repo's `global` workspace](https://github.com/inertlabs/infra/tree/main/terraform/environments/global).

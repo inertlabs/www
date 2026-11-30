@@ -3,24 +3,24 @@ title: Class Meeting Schedules
 description: "Give a class one or more meeting schedules — including rotating A/B and cycle-day patterns and schedules that run for only part of the term — so your Planner reflects exactly when class meets."
 category: classes
 publishedDate: 2026-08-10
-updatedDate: 2026-09-25
+updatedDate: 2026-11-29
 ---
 
 Each class in Helium can have one or more **schedules**. A schedule is a meeting pattern — the days and times a class meets — and Helium uses it to generate recurring **Class Schedule** items on your Planner for every occurrence within the class's date range.
 
 Most classes need just one simple weekly schedule. But a class can also have several schedules at once (a lecture plus a separate lab), follow a rotating pattern (A/B days or a fixed-length cycle), or have a schedule that runs for only part of the term.
 
-## Opening the Schedule Tab
+## Opening the Schedules Tab
 
-All schedules are managed from the **Schedule** tab of a class.
+All schedules are managed from the **Schedules** tab of a class.
 
   1. Open [**Classes**](https://app.heliumedu.com/classes) and click a class
-  2. Go to the **Schedule** tab
+  2. Go to the **Schedules** tab
   3. Under **Schedules**, click the **+** button to create a schedule, or click an existing schedule to edit it
 
 Each schedule appears as its own card showing its days and times. To remove a schedule, use the delete icon on its card.
 
-A schedule is optional — if a class has no fixed meeting time, you can leave the Schedule tab with no schedules.
+A schedule is optional — if a class has no fixed meeting time, you can leave the **Schedules** tab with no schedules.
 
 ## Weekly Schedules
 

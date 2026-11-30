@@ -27,7 +27,13 @@ export const redirects: Record<string, string> = {
     '/support/import-export-and-backup/printing-and-exporting-to-pdf-or-csv/',
   '/support/reminders-and-notifications/push-or-email-reminders-not-working':
     '/support/reminders-and-notifications/push-notifications-or-email-reminders-not-working/',
-  // Legacy aliases
+  '/support/notebook/linked-vs-standalone-notes':
+    '/support/notebook/using-the-notebook-linked-and-standalone-notes/',
+  '/support/calendar-and-schedule/adding-non-academic-events-to-the-planner':
+    '/support/calendar-and-schedule/adding-assignments-and-events/',
+  // Alias paths, maintained for old backlinks
+  '/support/getting-started/what-is-the-new-helium': '/support/',
+  // Alias paths, redirected to their current pages in the app
   '/login': 'https://app.heliumedu.com/signin',
   '/register': 'https://app.heliumedu.com/signup',
   '/logout': 'https://app.heliumedu.com/signin',

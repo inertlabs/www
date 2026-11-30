@@ -61,9 +61,9 @@ const faqs = [
       'Yes. Middle school, high school, college, university, grad school, homeschool — Helium fits every kind of student.',
   },
   {
-    title: 'Does Helium work outside the US?',
+    title: 'Does Helium work wherever I study?',
     description:
-      'Yes. Helium supports changing your time zone, week start, and date, time, and number formats.',
+      'Yes. Helium works anywhere in the world, in English or Spanish, with formats for your region.',
   },
   {
     title: 'What devices can I use Helium on?',
@@ -139,6 +139,7 @@ const softwareSchema = {
   author: {
     '@type': 'Organization',
     name: 'Helium Edu',
+    legalName: 'Inert Labs, LLC',
     url: SITE.site,
   },
   installUrl: IOS_STORE,
@@ -162,7 +163,7 @@ const softwareSchema = {
       {
         title: 'Built-in Grade Calculator',
         description:
-          'Project your grade with hypothetical scores, or find out exactly what you need on the Final to hit your target.',
+          'Project your grade or GPA with hypothetical scores, or find out exactly what you need on the Final to hit your target.',
         icon: 'tabler:calculator',
       },
       {
@@ -192,7 +193,7 @@ const softwareSchema = {
       {
         title: 'Travels with you',
         description:
-          'Native iOS and Android apps. Web in any browser. Your schedule stays in sync on every device.',
+          'Native iOS and Android apps with home screen widgets for what\'s due, web in any browser — synced everywhere.',
         icon: 'tabler:devices',
       },
     ]}
@@ -252,7 +253,7 @@ const softwareSchema = {
         <strong>Dark</strong> mode. Filter or search to drill into a busy view. Everything you need to stay sharp.
       </p>
       <p class="mt-4">
-        Your personal calendar still has its place. Pull in Google, Apple, or any iCal source alongside your Helium
+        Your personal calendar still has its place. Pull in Google, Apple, or any other calendar alongside your Helium
         schedule — or push Helium back the other way.
       </p>
     </Fragment>
@@ -275,7 +276,8 @@ const softwareSchema = {
     <Fragment slot="content">
       <p>
         Done with the spreadsheet? Us too. Helium recalculates your grades in real time — by class, by category, and
-        across the whole term — however your professor grades. The dashboard surfaces your overall grade,
+        across the whole term — however your professor grades. Pick your school's grade scale to see letter grades for
+        your classes, and add credits to track your GPA. The dashboard surfaces your overall grade and GPA,
         <strong>At-Risk Classes</strong>, <strong>Progress vs. Pace</strong>, and <strong>Pending Impact</strong>
         (where your ungraded work is piling up) at a glance, so you always know where your attention is most needed next.
       </p>
@@ -284,6 +286,8 @@ const softwareSchema = {
         precisely where the points are coming from. The built-in <strong>Grade Calculator</strong> goes further:
         drag sliders to set hypothetical scores and see your projected grade with (<strong>What Could I Get?</strong>),
         or enter a target grade to find out exactly what you need on the Final with (<strong>What Do I Need?</strong>).
+        Switch it to <strong>Term GPA</strong> to see how a class moves your GPA, or what it takes to reach the GPA you
+        want.
       </p>
     </Fragment>
     <Fragment slot="image">
@@ -361,7 +365,7 @@ const softwareSchema = {
   >
     <Fragment slot="content">
       Sometimes a calendar isn't what you need. The <strong>Todos</strong> view in the <strong>Planner</strong> turns
-      your assignments into a focused, checklist — sort and filter by anything, see what's due next,
+      your assignments into a focused checklist — sort and filter by anything, see what's due next,
       isolate one class to prep for an exam, or knock out what's piled up. When things get busy, this view is where
       you stay in control.
     </Fragment>
@@ -391,7 +395,8 @@ const softwareSchema = {
       <p class="mt-4">
         Increase a paper to a higher priority and it floats to the top of your <strong>Todos</strong> view. Link the
         textbook chapter to the reading and the right materials are one click away when you sit down to
-        work. For a weekly assignment, create it once, then clone it and reuse its template for the rest of the term.
+        work. Set a weekly reading to repeat and it's on your <strong>Planner</strong> for the rest of the term, or
+        clone an assignment to start the next one from it.
       </p>
     </Fragment>
   </Content>

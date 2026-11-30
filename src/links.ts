@@ -10,5 +10,5 @@ export const API_HOST = 'https://api.heliumedu.com';
 export const API_DOCS = `${API_HOST}/docs/`;
 export const API_SUPPORT_CONTACT = `${API_HOST}/api/common/support/contact/`;
 export const STATUS = 'https://status.heliumedu.com';
-export const GITHUB = 'https://github.com/HeliumEdu';
+export const GITHUB = 'https://github.com/inertlabs';
 export const PATREON = 'https://www.patreon.com/alexdlaird/membership';

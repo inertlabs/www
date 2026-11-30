@@ -3,7 +3,7 @@ title: Signing In with Google, Apple, or Microsoft
 description: "Sign in to Helium with your Google, Apple, or Microsoft account — and link to an existing email-and-password account if you already have one."
 category: account
 publishedDate: 2026-05-19
-updatedDate: 2026-05-28
+updatedDate: 2026-11-21
 ---
 
 In addition to signing in with an email and password, Helium supports signing in with your Google, Apple, or Microsoft account. This lets you log in without managing a separate password.
@@ -26,15 +26,21 @@ If you already have a Helium account with an email and password, you can link it
 
 Once linked, you can sign in using either your email and password _or_ your linked provider — whichever is more convenient.
 
-## Account Management with OAuth
+## Removing a Provider
 
-If your account was created entirely through Google, Apple, or Microsoft sign-in, a **Set Password** option appears in Settings. Clicking it lets you add a Helium password to your account — after which you can sign in with either your email and password or your linked provider, whichever you prefer.
+To stop signing in with a provider:
 
-**Forgot Password** only works for accounts that already have a Helium password. If your account has no Helium password, use your linked provider to sign in instead.
+  1. Go to **Settings** and click the provider icons beside your email address
+  2. Under **Sign-in Methods**, click the remove (broken link) icon next to the provider
+  3. Click **Remove** to confirm
 
-If your account has a linked OAuth provider, the **Change Email** option will not appear in Settings.
+You can't remove your only way to sign in, so the icons only open **Sign-in Methods** when your account has a Helium password or more than one provider. To remove your only provider, set a password first (see below).
 
-If your account is linked to both a password and an OAuth provider, the **Change Password** option remains available.
+## Accounts Without a Helium Password
+
+If you signed up with Google, Apple, or Microsoft, your account has no Helium password, so **Forgot Password** won't send you a reset email. Sign in with your provider, or add a password; see [Resetting Your Password](/support/account/resetting-your-password/#setting-a-password-for-the-first-time-oauth-accounts).
+
+If your account has a linked provider, the **Change Email** option won't appear in Settings.
 
 ## Related Articles
 
