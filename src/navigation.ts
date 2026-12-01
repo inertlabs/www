@@ -83,5 +83,5 @@ export const footerData = {
     { ariaLabel: 'GitHub', icon: 'tabler:brand-github', href: GITHUB },
     { ariaLabel: 'Patreon', icon: 'tabler:brand-patreon', href: PATREON },
   ],
-  footNote: `&copy; ${new Date().getFullYear()} Inert Labs, LLC`,
+  footNote: `&copy; ${new Date().getFullYear()} <a href="https://www.inertlabs.io" class="hover:underline">Inert Labs, LLC</a>`,
 };
