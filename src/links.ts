@@ -9,6 +9,7 @@ export const CONTACT_EMAIL = 'contact@heliumedu.com';
 export const API_HOST = 'https://api.heliumedu.com';
 export const API_DOCS = `${API_HOST}/docs/`;
 export const API_SUPPORT_CONTACT = `${API_HOST}/api/common/support/contact/`;
+export const API_SUPPORT_FORM_TOKEN = `${API_HOST}/api/common/support/token/`;
 export const STATUS = 'https://status.heliumedu.com';
 export const GITHUB = 'https://github.com/inertlabs';
 export const PATREON = 'https://www.patreon.com/alexdlaird/membership';
