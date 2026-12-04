@@ -10,6 +10,11 @@ import {
   PATREON,
 } from './links';
 
+const heliumForLinks = [
+  { text: 'Homeschool', href: getPermalink('/for-homeschool') },
+  { text: 'Educators', href: getPermalink('/for-educators') },
+];
+
 export const headerData = {
   links: [
     { text: 'About', href: getPermalink('/about') },
@@ -28,9 +33,14 @@ export const headerData = {
       ],
     },
     {
-      title: 'More',
+      title: 'Helium for',
+      links: heliumForLinks,
+    },
+    {
+      title: 'Project',
       links: [
         { text: 'Press', href: getPermalink('/press') },
+        { text: 'API', href: API_DOCS, target: '_blank' },
         { text: 'Service Status', href: STATUS, target: '_blank' },
         { text: 'GitHub', href: GITHUB, target: '_blank' },
         { text: 'Patreon', href: PATREON, target: '_blank' },
@@ -59,10 +69,7 @@ export const footerData = {
     },
     {
       title: 'Helium for',
-      links: [
-        { text: 'Homeschool', href: getPermalink('/for-homeschool') },
-        { text: 'Educators', href: getPermalink('/for-educators') },
-      ],
+      links: heliumForLinks,
     },
     {
       title: 'Project',
