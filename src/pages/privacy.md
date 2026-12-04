@@ -3,7 +3,7 @@ title: 'Privacy Policy'
 layout: '~/layouts/MarkdownLayout.astro'
 ---
 
-_Last updated November 29, 2026_
+_Last updated December 3, 2026_
 
 This Privacy Policy describes how Inert Labs, LLC ("Inert Labs," "we," "us," or "our") collects, uses, and shares information when you use Helium, including our website, mobile applications, and related services (collectively, the "Services").
 
@@ -19,7 +19,7 @@ Your use of the Services is also governed by our [Terms of Service](/terms/).
 
 ## 2. How We Use Your Information
 
-We use your information to provide and maintain the Services, authenticate users, sync and display planner/calendar data, send reminders (push or email), support import/export and private feed features, improve performance and reliability, and comply with legal obligations.
+We use your information to provide and maintain the Services, authenticate users, sync and display planner/calendar data, send reminders (push or email), support import/export, sharing, and private feed features, improve performance and reliability, and comply with legal obligations.
 
 ## 3. Information Sharing
 
@@ -35,6 +35,8 @@ Helium is open source. Our code is publicly available at [github.com/inertlabs](
 
 When you enable private calendar feeds, your calendar data (events, class schedules, and assignments with their details, such as completion and grades) becomes accessible to anyone with the unique feed URL. Treat these URLs as confidential.
 
+When you turn on sharing for a class or group, anyone signed in to Helium with its link can see it and add a copy to their own planner. That includes its title, dates and days off, room or online, credits, website, color, grade scale, teacher name and email, class schedules, categories and their weights, assignments (titles, dates, and times), the resources linked to it (titles, websites, and prices), and your time zone. It does not include sensitive data (grades, completion, priorities, notes, reminders, attachments), or your username and email. Treat these links like the content they share.
+
 ## 4. Data Storage and Security
 
 Your data is stored and processed on servers in the United States. We use reasonable technical and organizational safeguards to protect personal information, but no method of transmission or storage is completely secure.
@@ -45,7 +47,7 @@ We retain account data while your account is active. Accounts that are not verif
 
 ## 6. Your Rights and Choices
 
-You may access, export, or delete your data through the Services. You can revoke a connected app's access at any time from Settings in the Helium app. Changing your Helium password revokes your API token; connected apps keep their access until you revoke them. You can disable push notifications in your device settings and manage optional communications using available in-product settings or unsubscribe links.
+You may access, export, or delete your data through the Services. You can revoke a connected app's access at any time from Settings in the Helium app. Changing your Helium password revokes your API token; connected apps keep their access until you revoke them. You can turn sharing off or replace a share link at any time; copies others already added stay in their planners. You can disable push notifications in your device settings and manage optional communications using available in-product settings or unsubscribe links.
 
 ## 7. Cookies and Local Storage
 

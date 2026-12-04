@@ -3,7 +3,7 @@ title: What is Included in a Helium Backup (and What Isn't)?
 description: "What a Helium JSON backup includes — classes, assignments, grades, notes, reminders — and what it doesn't (attachments, preferences, login info)."
 category: import-export-and-backup
 publishedDate: 2026-05-19
-updatedDate: 2026-11-21
+updatedDate: 2026-12-03
 ---
 
 ## Overview
@@ -25,6 +25,8 @@ Helium backups contain nearly all of your account data, exported in JSON format.
   * **Feed URLs** — these are regenerated per-account
   * **User Preferences**
   * **Login and Account Information**
+
+> **Note:** To give someone a copy of a class or group without sensitive data (grades, completion, priorities, notes, reminders, attachments), see [Sharing Classes](/support/classes/sharing-classes/).
 
 > **Note:** To keep a copy of a note you can read outside Helium, save it as a PDF. See [Printing & Exporting to PDF or CSV](/support/import-export-and-backup/printing-and-exporting-to-pdf-or-csv/).
 

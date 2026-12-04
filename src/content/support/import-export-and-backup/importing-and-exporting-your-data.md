@@ -3,7 +3,7 @@ title: Importing & Exporting Your Data
 description: "Import and export your Helium data to back up, restore, or transfer your schedule between accounts."
 category: import-export-and-backup
 publishedDate: 2026-05-19
-updatedDate: 2026-11-29
+updatedDate: 2026-12-03
 ---
 
 ## Overview
@@ -42,6 +42,10 @@ A calendar only carries your schedule and due dates, so imported assignments sta
 
 > **Note:** A single `.ics` file imports into one place. If yours covers several classes, [connect your AI assistant](/support/getting-started/where-to-start-with-helium/#connect-your-ai-assistant) and it can sort the calendar into the right classes.
 
+## Sharing a Class
+
+To give others a copy of a class or group without sensitive data (grades, completion, priorities, notes, reminders, attachments), share it with a link or a file instead of a backup. See [Sharing Classes](/support/classes/sharing-classes/).
+
 ## Moving Data to Another Account
 
   1. Export your data from the source account (steps above)
@@ -56,6 +60,7 @@ Imports use the same JSON format as exports. To have your syllabi imported for y
 
   * [Switching from iStudiez Pro to Helium](/support/import-export-and-backup/switching-from-istudiez-pro-to-helium/)
   * [Switching from myHomework to Helium](/support/import-export-and-backup/switching-from-myhomework-to-helium/)
+  * [Sharing Classes](/support/classes/sharing-classes/)
   * [What Is Included in a Helium Backup (and What Isn't)?](/support/import-export-and-backup/what-is-included-in-a-helium-backup-and-what-isnt/)
   * [Re-Importing the "Example Schedule"](/support/import-export-and-backup/re-importing-the-example-schedule/)
   * [Where to Start with Helium](/support/getting-started/where-to-start-with-helium/)
