@@ -55,3 +55,5 @@ To learn how notes sync between devices and how unsaved notes are recovered, see
 ## Related Articles
 
   * [Printing & Exporting to PDF or CSV](/support/import-export-and-backup/printing-and-exporting-to-pdf-or-csv/)
+  * [Adding Assignments and Events](/support/calendar-and-schedule/adding-assignments-and-events/)
+  * [Using Helium on More Than One Device](/support/sync-and-integration/using-helium-on-more-than-one-device/)

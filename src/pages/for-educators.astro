@@ -1,0 +1,261 @@
+---
+import { Image } from 'astro:assets';
+import Layout from '~/layouts/PageLayout.astro';
+
+import Features from '~/components/widgets/Features.astro';
+import Steps from '~/components/widgets/Steps.astro';
+import Content from '~/components/widgets/Content.astro';
+import Faqs from '~/components/widgets/Faqs.astro';
+import DownloadBadges from '~/components/widgets/DownloadBadges.astro';
+import Button from '~/components/ui/Button.astro';
+
+import schedules from '~/assets/img/screenshots/week-view.png';
+import assignmentPlanner from '~/assets/img/screenshots/assignment-planner.png';
+import liveGrades from '~/assets/img/screenshots/grades-dashboard.png';
+import shareDialog from '~/assets/img/screenshots/share-dialog.png';
+
+import { APP_SIGNUP, PATREON, GITHUB } from '~/links';
+
+const metadata = {
+  title: 'Share Your Class Schedule With Students',
+  description:
+    'Share your class with one link. Students add its schedule, assignments, and due dates to their own free planner in one step, and Helium does their grade math from there.',
+};
+
+const faqs = [
+  {
+    title: 'What do students get when they add my class?',
+    description:
+      'The class with its meeting schedule, assignments and due dates, grading categories, and linked books and materials, in their own planner. After that it\'s theirs. They check off work, record grades, and set their own reminders.',
+  },
+  {
+    title: 'Who sees what?',
+    description:
+      'Everyone has their own planner, and nobody sees anyone else\'s. Students don\'t get your grades, notes, or reminders, and you don\'t see theirs. Helium isn\'t a gradebook, and it has no social features.',
+  },
+  {
+    title: 'Do students need an account?',
+    description:
+      'Yes, a free one. They sign up when they open your link. It runs in any modern browser, Chromebooks included, so a phone isn\'t required.',
+  },
+  {
+    title: 'Does it replace my LMS?',
+    description:
+      'No, it works alongside it. Your LMS still handles submissions and grades. Helium gives students the rest: when class meets, how their grade adds up, and every due date in a planner they keep. They can subscribe to their LMS calendar in Helium, too.',
+  },
+  {
+    title: 'What if I change the class later?',
+    description:
+      'Students get the class as it is when they add it, and after that their copy is their own, so let them know about changes. Anyone who adds it later gets the latest version.',
+  },
+  {
+    title: 'Can I stop sharing?',
+    description:
+      'Yes. Turn sharing off anytime, or replace the link with a new one. Students who already added the class keep their copy.',
+  },
+  {
+    title: 'Does it cost anything, for me or my students?',
+    description:
+      'No. Helium is free for everyone, with no ads and no data sales. It\'s <a href="' +
+      GITHUB +
+      '" target="_blank" rel="noopener" class="text-primary hover:underline">open source</a> and funded by <a href="' +
+      PATREON +
+      '" target="_blank" rel="noopener" class="text-primary hover:underline">Patreon supporters</a>.',
+  },
+];
+
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqs.map(({ title, description }) => ({
+    '@type': 'Question',
+    name: title,
+    acceptedAnswer: {
+      '@type': 'Answer',
+      text: description,
+    },
+  })),
+};
+---
+
+<Layout metadata={metadata}>
+  <section class="relative overflow-hidden">
+    <div class="absolute inset-0 -z-10 bg-gradient-to-b from-blue-50/60 via-white to-white dark:from-primary/15 dark:via-transparent dark:to-transparent"></div>
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 pt-12 md:pt-20 pb-12 md:pb-16 text-center">
+      <p class="text-base text-primary font-bold tracking-wide uppercase">Helium for Educators</p>
+      <h1 class="mt-3 text-5xl md:text-6xl font-bold leading-tight tracking-tight text-gray-900 dark:text-white">
+        Your syllabus.<br class="hidden lg:inline" /> <span class="text-primary">In every student's planner.</span>
+      </h1>
+      <p class="mt-6 max-w-3xl mx-auto text-lg md:text-xl text-muted">
+        Set up your class once and share it with a link. Every student gets the schedule, assignments, and due dates in
+        their own planner, in one step. Free for you, and free for your students.
+      </p>
+      <div class="mt-8 flex flex-col sm:flex-row items-center justify-center gap-3">
+        <Button variant="primary" text="Sign up" href={APP_SIGNUP} target="_blank" icon="tabler:user-plus" />
+        <Button variant="secondary" text="Read more" href="#overview" />
+      </div>
+    </div>
+  </section>
+
+  <DownloadBadges />
+
+  <div id="overview"></div>
+
+  <Steps
+    id="share"
+    title="From your planner to theirs."
+    subtitle="No rosters, no class codes, nothing for you to manage."
+    items={[
+      {
+        title: 'Set up your class',
+        description:
+          'Add the class to your own planner: its meeting schedule, assignments and due dates, grading categories, and the books and materials it uses.',
+        icon: 'tabler:school',
+      },
+      {
+        title: 'Share the link',
+        description:
+          'Turn on sharing, then post the link wherever your students already look.',
+        icon: 'tabler:share',
+      },
+      {
+        title: 'Students add it',
+        description:
+          'Students open the link, preview the class, and add it to their planner in one step. Anyone without an account signs up on the way.',
+        icon: 'tabler:users',
+      },
+      {
+        title: 'They stay on top of it',
+        description:
+          'Every due date is in their planner from day one. They add reminders where they want them, and Helium works out their grades as the term goes.',
+        icon: 'tabler:trending-up',
+      },
+    ]}
+  >
+    <Fragment slot="image">
+      <Image src={shareDialog} alt="Share dialog" class="rounded-lg shadow-lg mx-auto w-full" widths={[400, 600, 800, 1000]} sizes="(max-width: 768px) 100vw, 384px" />
+    </Fragment>
+    <Fragment slot="bg">
+      <div class="absolute inset-0 bg-blue-50/40 dark:bg-white/[0.03]"></div>
+    </Fragment>
+  </Steps>
+
+  <Content
+    id="different"
+    isReversed
+    tagline="Why Helium"
+    title="A planner that understands school."
+    subtitle="The Difference."
+  >
+    <Fragment slot="content">
+      <p>
+        Helium is built around how school actually works, so the class you share arrives as a class: its meeting times,
+        its assignments, and the categories its grade is built from.
+      </p>
+      <p class="mt-4">
+        From there, Helium does the math. Students see whether they're <strong>Ahead</strong>,
+        <strong>On Track</strong>, or <strong>Behind</strong> for this point in the term, which classes are slipping
+        below the threshold they set, and exactly what they need on the final. They'd otherwise be asking you the week
+        before.
+      </p>
+    </Fragment>
+    <Fragment slot="image">
+      <Image src={liveGrades} alt="Grades dashboard" class="rounded-lg shadow-lg" widths={[640, 960, 1280, 1600]} sizes="(max-width: 768px) 100vw, 50vw" />
+    </Fragment>
+  </Content>
+
+  <Content
+    id="schedules"
+    tagline="Real School Schedules"
+    title="Whatever schedule your school runs."
+    subtitle="The Calendar."
+  >
+    <Fragment slot="content">
+      <p>
+        A/B days, a rotating block schedule, or a lab that meets on different days than the lecture? Set it up once,
+        and every student who adds your class gets it right, without working out which day it is.
+      </p>
+    </Fragment>
+    <Fragment slot="image">
+      <Image src={schedules} alt="Week view" class="rounded-lg shadow-lg" widths={[640, 960, 1280, 1600]} sizes="(max-width: 768px) 100vw, 50vw" />
+    </Fragment>
+    <Fragment slot="bg">
+      <div class="absolute inset-0 bg-blue-50/40 dark:bg-white/[0.03]"></div>
+    </Fragment>
+  </Content>
+
+  <Content
+    id="assignments"
+    isReversed
+    tagline="Assignments"
+    title="Every assignment, already in place."
+    subtitle="The Syllabus."
+    image={{
+      src: assignmentPlanner,
+      alt: 'Assignment editor',
+    }}
+  >
+    <Fragment slot="content">
+      <p>
+        Students don't need to copy anything down from the syllabus. Every due date is in their planner from the start,
+        a weekly reading you set to repeat is there for the rest of the term, and the book it comes from is linked right
+        to it. They add their own priorities, notes, reminders, and grades on top.
+      </p>
+    </Fragment>
+  </Content>
+
+  <Features
+    id="who"
+    title="For anyone who plans a class."
+    columns={3}
+    items={[
+      {
+        title: 'Teachers',
+        description: 'Share each section\'s schedule on day one, A/B days and all.',
+        icon: 'tabler:chalkboard',
+      },
+      {
+        title: 'Professors',
+        description: 'Put the whole syllabus\'s due dates in every student\'s planner.',
+        icon: 'tabler:school',
+      },
+      {
+        title: 'Tutors',
+        description: 'Share sessions and deliverables with each student you work with.',
+        icon: 'tabler:user-check',
+      },
+      {
+        title: 'Co-op leaders',
+        description: 'Hand every family the same class, schedule and all.',
+        icon: 'tabler:users-group',
+      },
+      {
+        title: 'Homeschool parents',
+        description: 'Plan a class once and share it with each of your students.',
+        icon: 'tabler:home',
+      },
+      {
+        title: 'Students, too',
+        description: 'Sharing works for anyone, so a classmate can share with a friend who joins late.',
+        icon: 'tabler:friends',
+      },
+    ]}
+  >
+    <Fragment slot="bg">
+      <div class="absolute inset-0 bg-blue-50/40 dark:bg-white/[0.03]"></div>
+    </Fragment>
+  </Features>
+
+  <Faqs id="faqs" title="FAQs." items={faqs} />
+  <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} is:inline />
+
+  <section class="relative overflow-hidden">
+    <div class="absolute inset-0 -z-10 bg-gradient-to-b from-white via-blue-50/40 to-blue-50/80 dark:from-transparent dark:via-primary/5 dark:to-primary/10"></div>
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 py-16 md:py-20 text-center">
+      <h2 class="text-4xl md:text-5xl font-bold tracking-tighter font-heading text-heading">Share your first class.</h2>
+      <div class="mt-8 flex flex-wrap items-center justify-center gap-3">
+        <Button variant="primary" text="Sign up" href={APP_SIGNUP} target="_blank" icon="tabler:user-plus" />
+      </div>
+    </div>
+  </section>
+</Layout>

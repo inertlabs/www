@@ -34,3 +34,7 @@ The overall grade of a term is a flat average of each class's current grade, so 
   * [Grade Calculator](/support/grades-and-progress/grade-calculator/)
   * [Setting Up Weighted Grading & Assignment Categories](/support/grades-and-progress/setting-up-weighted-grading-assignment-categories/)
   * [Understanding the Grades Dashboard](/support/grades-and-progress/understanding-the-grades-dashboard/)
+  * [Adding Assignments and Events](/support/calendar-and-schedule/adding-assignments-and-events/)
+  * [Choosing a Grade Scale](/support/grades-and-progress/choosing-a-grade-scale/)
+  * [Why Your Grades Might Not Match Your LMS' or Teacher's](/support/grades-and-progress/why-your-grades-might-not-match-your-lms-or-teachers/)
+  * [Tracking Pass/Fail Classes](/support/grades-and-progress/tracking-pass-fail-classes/)

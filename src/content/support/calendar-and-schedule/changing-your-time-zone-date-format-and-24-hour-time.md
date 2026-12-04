@@ -43,3 +43,4 @@ Under **Calendar**, choose a day from **Week starts on**, such as **Monday**.
 
   * [Changing the App Theme (Dark Mode)](/support/account/changing-the-app-theme-dark-mode/)
   * [Using Helium on More Than One Device](/support/sync-and-integration/using-helium-on-more-than-one-device/)
+  * [Planner Views, and Changing Your Default](/support/calendar-and-schedule/planner-views-and-changing-your-default/)

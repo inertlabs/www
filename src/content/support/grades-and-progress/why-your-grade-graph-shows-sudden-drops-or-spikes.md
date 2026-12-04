@@ -19,3 +19,8 @@ Sudden changes in grades on the graph usually come from newly added or corrected
   1. Click the grade point on the graph that reflects the spike or drop, which will open the corresponding assignment; check that the grade and category are correct
   2. Double-check the grades and categories of surrounding assignments (using the "Todos" view and sorting by **Due** can make this easier)
   3. If the whole line moved, not just one point, check in **[Classes](https://app.heliumedu.com/classes)** that the category weights haven't changed and are correct
+
+## Related Articles
+
+  * [Understanding the Grades Dashboard](/support/grades-and-progress/understanding-the-grades-dashboard/)
+  * [Why Your Grades Might Not Match Your LMS' or Teacher's](/support/grades-and-progress/why-your-grades-might-not-match-your-lms-or-teachers/)

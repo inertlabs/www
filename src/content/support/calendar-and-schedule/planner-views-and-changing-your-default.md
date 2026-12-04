@@ -52,3 +52,4 @@ You can reschedule assignments and events by dragging them to a different time s
 
   * [Customizing Colors for Planner Display](/support/calendar-and-schedule/customizing-colors-for-planner-display/)
   * [Changing Your Language, Time Zone, Date Format, and 24-Hour Time](/support/calendar-and-schedule/changing-your-time-zone-date-format-and-24-hour-time/)
+  * [Why Items Aren't Showing on the Planner](/support/calendar-and-schedule/why-items-arent-showing-on-the-planner/)

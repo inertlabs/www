@@ -62,3 +62,4 @@ Helium refreshes External Calendars on a periodic basis. If the source calendar 
   * [Class Meeting Schedules](/support/classes/class-meeting-schedules/)
   * [Setting Up and Managing Classes](/support/classes/setting-up-and-managing-classes/)
   * [How to Sync Google, Apple, or Other Calendars into Helium Using External Calendars](/support/sync-and-integration/how-to-sync-google-apple-or-other-calendars-into-helium-using-external-calendars/)
+  * [Adding Assignments and Events](/support/calendar-and-schedule/adding-assignments-and-events/)

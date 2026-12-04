@@ -30,11 +30,10 @@ Helium backups contain nearly all of your account data, exported in JSON format.
 
 > **Note:** To keep a copy of a note you can read outside Helium, save it as a PDF. See [Printing & Exporting to PDF or CSV](/support/import-export-and-backup/printing-and-exporting-to-pdf-or-csv/).
 
-## **Related Articles**
+## Related Articles
 
-  * **[Importing & Exporting Your Data](/support/import-export-and-backup/importing-and-exporting-your-data/)**
-  * **[Using Resources to Track Study Materials](/support/notebook/using-resources-to-track-study-materials/)**
-  * **[Setting Up and Managing Reminders](/support/reminders-and-notifications/setting-up-and-managing-reminders/)**
-  * **[How to Export Data to an iCal/ICS File](/support/sync-and-integration/how-to-export-data-to-an-icalics-file/)**
-  * **[Printing & Exporting to PDF or CSV](/support/import-export-and-backup/printing-and-exporting-to-pdf-or-csv/)**
-
+  * [Importing & Exporting Your Data](/support/import-export-and-backup/importing-and-exporting-your-data/)
+  * [How to Export Data to an iCal/ICS File](/support/sync-and-integration/how-to-export-data-to-an-icalics-file/)
+  * [Printing & Exporting to PDF or CSV](/support/import-export-and-backup/printing-and-exporting-to-pdf-or-csv/)
+  * [Sharing Classes](/support/classes/sharing-classes/)
+  * [Re-Importing the "Example Schedule"](/support/import-export-and-backup/re-importing-the-example-schedule/)

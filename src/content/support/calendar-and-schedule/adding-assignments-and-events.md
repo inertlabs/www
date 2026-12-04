@@ -40,3 +40,4 @@ Deleting an event also deletes its note, attachments, and reminders.
   * [Setting Up and Managing Reminders](/support/reminders-and-notifications/setting-up-and-managing-reminders/)
   * [Using the Notebook: Linked and Standalone Notes](/support/notebook/using-the-notebook-linked-and-standalone-notes/)
   * [Why Items Aren't Showing on the Planner](/support/calendar-and-schedule/why-items-arent-showing-on-the-planner/)
+  * [Repeating Assignments and Events](/support/calendar-and-schedule/repeating-assignments-and-events/)

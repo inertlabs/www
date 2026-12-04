@@ -45,3 +45,4 @@ If your account has a linked provider, the **Change Email** option won't appear 
 ## Related Articles
 
   * [Resetting Your Password](/support/account/resetting-your-password/)
+  * [Getting the Helium App (iOS, Android, and Web)](/support/getting-started/getting-the-helium-app-ios-android-and-web/)

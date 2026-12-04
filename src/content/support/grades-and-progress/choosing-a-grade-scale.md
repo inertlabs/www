@@ -45,3 +45,4 @@ When a class has a grade scale, its card on the **Classes** page shows it.
   * [How Helium Calculates Your Grades](/support/grades-and-progress/how-helium-calculates-your-grades/)
   * [Understanding the Grades Dashboard](/support/grades-and-progress/understanding-the-grades-dashboard/)
   * [Setting Up and Managing Classes](/support/classes/setting-up-and-managing-classes/)
+  * [Tracking Pass/Fail Classes](/support/grades-and-progress/tracking-pass-fail-classes/)

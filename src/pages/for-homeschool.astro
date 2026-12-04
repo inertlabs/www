@@ -1,0 +1,265 @@
+---
+import { Image } from 'astro:assets';
+import Layout from '~/layouts/PageLayout.astro';
+
+import Features from '~/components/widgets/Features.astro';
+import Steps from '~/components/widgets/Steps.astro';
+import Content from '~/components/widgets/Content.astro';
+import Faqs from '~/components/widgets/Faqs.astro';
+import DownloadBadges from '~/components/widgets/DownloadBadges.astro';
+import Button from '~/components/ui/Button.astro';
+
+import schedules from '~/assets/img/screenshots/week-view.png';
+import classesList from '~/assets/img/screenshots/class-manager.png';
+import liveGrades from '~/assets/img/screenshots/grades-dashboard.png';
+import gradeCalculator from '~/assets/img/screenshots/grade-calculator-square.png';
+import shareImport from '~/assets/img/screenshots/share-import.png';
+
+import { APP_SIGNUP, PATREON, GITHUB } from '~/links';
+
+const metadata = {
+  title: 'Free Homeschool Planner',
+  description:
+    'A free homeschool planner for your school year, not Fall/Spring. Plan classes on your own calendar, share them with your students or your co-op, and let Helium do their grade and GPA math.',
+};
+
+const faqs = [
+  {
+    title: 'Is Helium really free for homeschool families?',
+    description:
+      'Yes, for every student in the family, with no per-student fees. No ads, no data sales. Helium is <a href="' +
+      GITHUB +
+      '" target="_blank" rel="noopener" class="text-primary hover:underline">open source</a> and funded by <a href="' +
+      PATREON +
+      '" target="_blank" rel="noopener" class="text-primary hover:underline">Patreon supporters</a>.',
+  },
+  {
+    title: 'How does it work with more than one child?',
+    description:
+      'Each student has their own free account and planner. Build a class once and share it with a link, and each of them adds it with its schedule, assignments, and grading categories. Your grades and notes stay with you.',
+  },
+  {
+    title: 'Does our school year have to follow Fall and Spring?',
+    description:
+      'No. Each term has its own start and end dates, so a year-round calendar, a six-week unit, or a summer session all fit. A class can also meet for just part of a term.',
+  },
+  {
+    title: 'What happens when we fall behind?',
+    description:
+      'Each student drags an assignment to a new day on their Planner, or changes its due date. Add a break to their term and class meetings come off those days for every class.',
+  },
+  {
+    title: 'We don\'t grade everything, or we grade pass/fail. Is that OK?',
+    description:
+      'Yes. Grades are optional, and an assignment you leave ungraded stays out of the math. For a pass/fail class, leave its credits empty and it stays out of the GPA. See <a href="/support/grades-and-progress/tracking-pass-fail-classes/" class="text-primary hover:underline">Tracking Pass/Fail Classes</a>.',
+  },
+  {
+    title: 'Does Helium keep attendance or make transcripts?',
+    description:
+      'No. Helium plans the work and does the grade math, but it doesn\'t log attendance or build transcripts. Your students can print their Grades page for your records, and you can use the GPA it calculates on the transcript you put together.',
+  },
+];
+
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqs.map(({ title, description }) => ({
+    '@type': 'Question',
+    name: title,
+    acceptedAnswer: {
+      '@type': 'Answer',
+      text: description,
+    },
+  })),
+};
+---
+
+<Layout metadata={metadata}>
+  <section class="relative overflow-hidden">
+    <div class="absolute inset-0 -z-10 bg-gradient-to-b from-blue-50/60 via-white to-white dark:from-primary/15 dark:via-transparent dark:to-transparent"></div>
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 pt-12 md:pt-20 pb-12 md:pb-16 text-center">
+      <p class="text-base text-primary font-bold tracking-wide uppercase">Helium for Homeschool</p>
+      <h1 class="mt-3 text-5xl md:text-6xl font-bold leading-tight tracking-tight text-gray-900 dark:text-white">
+        Your school year.<br class="hidden md:inline" /> <span class="text-primary">On your calendar.</span>
+      </h1>
+      <p class="mt-6 max-w-3xl mx-auto text-lg md:text-xl text-muted">
+        Plan each class once, share it with your students or your co-op, and let Helium keep their schedule and do their
+        grade math. Free, for every student in the family.
+      </p>
+      <div class="mt-8 flex flex-col sm:flex-row items-center justify-center gap-3">
+        <Button variant="primary" text="Sign up" href={APP_SIGNUP} target="_blank" icon="tabler:user-plus" />
+        <Button variant="secondary" text="Read more" href="#overview" />
+      </div>
+    </div>
+  </section>
+
+  <DownloadBadges />
+
+  <div id="overview"></div>
+
+  <Content
+    id="different"
+    tagline="Why Helium"
+    title="Less copying. More teaching."
+    subtitle="The Difference."
+  >
+    <Fragment slot="content">
+      <p>
+        Build a class once, and each of your students gets their own copy: the schedule, the assignments, and how the
+        grade is weighted. As they record grades, Helium works out every class grade and their GPA, term by term and
+        across years, so the number for the transcript is already done.
+      </p>
+      <p class="mt-4">It all runs on the dates you set, so your year starts when you start it.</p>
+    </Fragment>
+    <Fragment slot="image">
+      <Image src={liveGrades} alt="Grades dashboard" class="rounded-lg shadow-lg" widths={[640, 960, 1280, 1600]} sizes="(max-width: 768px) 100vw, 50vw" />
+    </Fragment>
+    <Fragment slot="bg">
+      <div class="absolute inset-0 bg-blue-50/40 dark:bg-white/[0.03]"></div>
+    </Fragment>
+  </Content>
+
+  <Steps
+    id="share"
+    title='Plan it once.<br class="hidden md:inline" /> Share it with everyone.'
+    subtitle="You're the teacher. Build the class in your account, then hand it out."
+    items={[
+      {
+        title: 'Build the class',
+        description:
+          'Add the class to your own planner: its meeting schedule, assignments and due dates, grading categories, and the books and materials it uses.',
+        icon: 'tabler:school',
+      },
+      {
+        title: 'Share the link',
+        description:
+          'Turn on sharing and send the link to one student, all of them, or your whole co-op.',
+        icon: 'tabler:share',
+      },
+      {
+        title: 'Each student adds it',
+        description:
+          'Students set up their school year and add the class to their own planner in one step. Your grades and notes never leave your account.',
+        icon: 'tabler:users',
+      },
+      {
+        title: 'They take it from there',
+        description:
+          'Each student checks off work, records grades, and sets their own reminders, while you keep your master copy.',
+        icon: 'tabler:checkbox',
+      },
+    ]}
+  >
+    <Fragment slot="image">
+      <Image src={shareImport} alt="Adding a shared class" class="rounded-lg shadow-lg mx-auto w-full" widths={[400, 600, 800, 1000]} sizes="(max-width: 768px) 100vw, 384px" />
+    </Fragment>
+  </Steps>
+
+  <Content
+    id="schedules"
+    isReversed
+    tagline="Flexible Schedules"
+    title="Fits the way your family schools."
+    subtitle="The Calendar."
+  >
+    <Fragment slot="content">
+      <p>
+        Each term has its own start and end dates, so a year-round calendar, a six-week unit, or a summer session all
+        fit. Add a break once and it comes off every class.
+      </p>
+      <p class="mt-4">
+        A class doesn't have to meet the same way every week. A lesson at home and a lab at co-op, A/B days, or a
+        rotating schedule all work, and so does a co-op session that runs for part of the term.
+      </p>
+      <p class="mt-4">
+        Subscribe to your co-op's calendar, or any Google or Apple calendar, and it shows right alongside your classes.
+      </p>
+    </Fragment>
+    <Fragment slot="image">
+      <Image src={schedules} alt="Week view" class="rounded-lg shadow-lg" widths={[640, 960, 1280, 1600]} sizes="(max-width: 768px) 100vw, 50vw" />
+      <Image src={classesList} alt="Classes list" class="mt-4 rounded-lg shadow-lg" widths={[640, 960, 1280, 1600]} sizes="(max-width: 768px) 100vw, 50vw" />
+    </Fragment>
+    <Fragment slot="bg">
+      <div class="absolute inset-0 bg-blue-50/40 dark:bg-white/[0.03]"></div>
+    </Fragment>
+  </Content>
+
+  <Content
+    id="grades"
+    tagline="Grades & GPA"
+    title="The math, done for you."
+    subtitle="The Bottom Line."
+  >
+    <Fragment slot="content">
+      <p>
+        When a student records a grade, Helium recalculates the class, its categories, and their whole term. Pick the
+        grade scale you use, add credits, and the GPA follows, for the term and across years. A class that grades
+        differently can have its own scale.
+      </p>
+      <p class="mt-4">
+        Students see whether they're <strong>Ahead</strong>, <strong>On Track</strong>, or <strong>Behind</strong>
+        for this point in the term, and <strong>At-Risk Classes</strong> surface when a class slips below the
+        threshold they set. The <strong>Grade Calculator</strong> shows exactly what they need on the final to reach
+        their target.
+      </p>
+    </Fragment>
+    <Fragment slot="image">
+      <Image src={gradeCalculator} alt="Grade Calculator" class="rounded-lg shadow-lg mx-auto w-full max-w-md" widths={[480, 720, 960]} sizes="(max-width: 768px) 100vw, 40vw" />
+    </Fragment>
+  </Content>
+
+  <Features
+    id="more"
+    title="Everything else you'd expect."
+    columns={3}
+    items={[
+      {
+        title: 'Color-coded by subject',
+        description: 'Every class gets its own color, so a busy week reads at a glance.',
+        icon: 'tabler:palette',
+      },
+      {
+        title: 'Nudges, never nags',
+        description: 'Push reminders on iOS, Android, and web, or email, before lessons and due dates.',
+        icon: 'tabler:bell',
+      },
+      {
+        title: 'Every device',
+        description: 'Native iOS and Android apps with home screen widgets, plus the web.',
+        icon: 'tabler:devices',
+      },
+      {
+        title: 'Print what you need',
+        description: 'Print a week of the Planner for the fridge, and students can print their Grades page for your records.',
+        icon: 'tabler:printer',
+      },
+      {
+        title: 'Multiple languages',
+        description: 'Pick your language, with date and number formats for your region.',
+        icon: 'tabler:language',
+      },
+      {
+        title: 'Free and open',
+        description: 'No ads, no data sales, no per-student fees. Open source and funded by its supporters.',
+        icon: 'tabler:heart',
+      },
+    ]}
+  >
+    <Fragment slot="bg">
+      <div class="absolute inset-0 bg-blue-50/40 dark:bg-white/[0.03]"></div>
+    </Fragment>
+  </Features>
+
+  <Faqs id="faqs" title="FAQs." items={faqs} />
+  <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} is:inline />
+
+  <section class="relative overflow-hidden">
+    <div class="absolute inset-0 -z-10 bg-gradient-to-b from-white via-blue-50/40 to-blue-50/80 dark:from-transparent dark:via-primary/5 dark:to-primary/10"></div>
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 py-16 md:py-20 text-center">
+      <h2 class="text-4xl md:text-5xl font-bold tracking-tighter font-heading text-heading">Set up your school year.</h2>
+      <div class="mt-8 flex flex-wrap items-center justify-center gap-3">
+        <Button variant="primary" text="Sign up" href={APP_SIGNUP} target="_blank" icon="tabler:user-plus" />
+      </div>
+    </div>
+  </section>
+</Layout>

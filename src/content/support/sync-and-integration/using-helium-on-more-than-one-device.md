@@ -36,3 +36,4 @@ Signing out of that device removes them.
 
   * [Getting the Helium App (iOS, Android, and Web)](/support/getting-started/getting-the-helium-app-ios-android-and-web/)
   * [Using the Notebook: Linked and Standalone Notes](/support/notebook/using-the-notebook-linked-and-standalone-notes/)
+  * [Changing Your Language, Time Zone, Date Format, and 24-Hour Time](/support/calendar-and-schedule/changing-your-time-zone-date-format-and-24-hour-time/)

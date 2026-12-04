@@ -42,3 +42,4 @@ Prior credits count toward **All** at your prior GPA, like one more term on its 
   * [Understanding the Grades Dashboard](/support/grades-and-progress/understanding-the-grades-dashboard/)
   * [Grade Calculator](/support/grades-and-progress/grade-calculator/)
   * [Setting Up and Managing Classes](/support/classes/setting-up-and-managing-classes/)
+  * [Tracking Pass/Fail Classes](/support/grades-and-progress/tracking-pass-fail-classes/)

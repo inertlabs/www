@@ -51,3 +51,6 @@ If you change the due date or start time of an assignment or event, its reminder
   * [Reminder Types: Push vs. Email Notifications](/support/reminders-and-notifications/reminder-types-push-vs-email-notifications/)
   * [Push Notifications or Email Reminders Not Working](/support/reminders-and-notifications/push-notifications-or-email-reminders-not-working/)
   * [Getting the Helium App (iOS, Android, and Web)](/support/getting-started/getting-the-helium-app-ios-android-and-web/)
+  * [Adding Assignments and Events](/support/calendar-and-schedule/adding-assignments-and-events/)
+  * [Repeating Assignments and Events](/support/calendar-and-schedule/repeating-assignments-and-events/)
+  * [Where to Start with Helium](/support/getting-started/where-to-start-with-helium/)

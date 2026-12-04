@@ -24,3 +24,6 @@ Weighted categories let you match your teacher's grading scheme (e.g., Homework 
   * [Setting Up and Managing Classes](/support/classes/setting-up-and-managing-classes/)
   * [How Helium Calculates Your Grades](/support/grades-and-progress/how-helium-calculates-your-grades/)
   * [Why Your Grades Might Not Match Your LMS' or Teacher's](/support/grades-and-progress/why-your-grades-might-not-match-your-lms-or-teachers/)
+  * [Where to Start with Helium](/support/getting-started/where-to-start-with-helium/)
+  * [Grade Calculator](/support/grades-and-progress/grade-calculator/)
+  * [Understanding the Grades Dashboard](/support/grades-and-progress/understanding-the-grades-dashboard/)

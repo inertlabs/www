@@ -73,3 +73,6 @@ Deleting a class also deletes its note, schedules, categories, attachments, and 
   * [Tracking Your GPA](/support/grades-and-progress/tracking-your-gpa/)
   * [Cancelling Class Sessions and Setting Term Holidays](/support/classes/cancelling-class-sessions-and-setting-term-holidays/)
   * [Why Items Aren't Showing on the Planner](/support/calendar-and-schedule/why-items-arent-showing-on-the-planner/)
+  * [Sharing Classes](/support/classes/sharing-classes/)
+  * [Where to Start with Helium](/support/getting-started/where-to-start-with-helium/)
+  * [Choosing a Grade Scale](/support/grades-and-progress/choosing-a-grade-scale/)

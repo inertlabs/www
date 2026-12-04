@@ -58,6 +58,13 @@ export const footerData = {
       ],
     },
     {
+      title: 'Helium for',
+      links: [
+        { text: 'Homeschool', href: getPermalink('/for-homeschool') },
+        { text: 'Educators', href: getPermalink('/for-educators') },
+      ],
+    },
+    {
       title: 'Project',
       links: [
         { text: 'Support', href: getPermalink('/support') },

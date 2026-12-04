@@ -18,3 +18,7 @@ Helium supports Light, Dark, and System-synced themes. You can change the theme 
      * **System** (auto-brightness icon) — follows your current device's appearance setting
 
 The theme change takes effect immediately and is saved to your account, so it will apply across all your devices.
+
+## Related Articles
+
+  * [Changing Your Language, Time Zone, Date Format, and 24-Hour Time](/support/calendar-and-schedule/changing-your-time-zone-date-format-and-24-hour-time/)

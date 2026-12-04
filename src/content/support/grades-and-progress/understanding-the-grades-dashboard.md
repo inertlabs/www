@@ -82,3 +82,5 @@ A category may show a smaller contribution than its configured weight if its cur
   * [Setting Up Weighted Grading & Assignment Categories](/support/grades-and-progress/setting-up-weighted-grading-assignment-categories/)
   * [Grade Calculator](/support/grades-and-progress/grade-calculator/)
   * [Why Your Grade Graph Shows Sudden Drops or Spikes](/support/grades-and-progress/why-your-grade-graph-shows-sudden-drops-or-spikes/)
+  * [Choosing a Grade Scale](/support/grades-and-progress/choosing-a-grade-scale/)
+  * [Tracking Pass/Fail Classes](/support/grades-and-progress/tracking-pass-fail-classes/)

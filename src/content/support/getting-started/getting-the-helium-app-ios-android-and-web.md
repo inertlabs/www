@@ -53,5 +53,7 @@ When you sign in on a new device, all your classes, assignments, grades, and set
 ## Related Articles
 
   * [Signing In with Google, Apple, or Microsoft](/support/account/signing-in-with-google-apple-or-microsoft/)
-  * [Resetting Your Password](/support/account/resetting-your-password/)
   * [Using Helium on More Than One Device](/support/sync-and-integration/using-helium-on-more-than-one-device/)
+  * [Where to Start with Helium](/support/getting-started/where-to-start-with-helium/)
+  * [Push Notifications or Email Reminders Not Working](/support/reminders-and-notifications/push-notifications-or-email-reminders-not-working/)
+  * [Setting Up and Managing Reminders](/support/reminders-and-notifications/setting-up-and-managing-reminders/)

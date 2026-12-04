@@ -65,3 +65,4 @@ Imports use the same JSON format as exports. To have your syllabi imported for y
   * [Re-Importing the "Example Schedule"](/support/import-export-and-backup/re-importing-the-example-schedule/)
   * [Where to Start with Helium](/support/getting-started/where-to-start-with-helium/)
   * [Using the Helium API](/support/sync-and-integration/using-the-helium-api/)
+  * [Printing & Exporting to PDF or CSV](/support/import-export-and-backup/printing-and-exporting-to-pdf-or-csv/)

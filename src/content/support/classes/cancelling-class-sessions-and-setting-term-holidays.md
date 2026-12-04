@@ -51,4 +51,3 @@ On a day cycle, a cancellation doesn't change the rotation: the next school day 
 
   * [Setting Up and Managing Classes](/support/classes/setting-up-and-managing-classes/)
   * [Class Meeting Schedules](/support/classes/class-meeting-schedules/)
-  * [Planner Views, and Changing Your Default](/support/calendar-and-schedule/planner-views-and-changing-your-default/)
