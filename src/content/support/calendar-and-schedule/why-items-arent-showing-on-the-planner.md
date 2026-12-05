@@ -3,7 +3,7 @@ title: Why Items Aren't Showing on the Planner
 description: "Troubleshoot missing assignments, events, class schedules, and External Calendars on your Helium Planner — common causes and fixes."
 category: calendar-and-schedule
 publishedDate: 2026-05-19
-updatedDate: 2026-11-29
+updatedDate: 2026-12-05
 ---
 
 If something isn't appearing on your Planner, one of the causes below is usually responsible. The first three apply to anything that can show on the Planner; the later sections cover what's specific to each item type.
@@ -14,7 +14,9 @@ If something isn't appearing on your Planner, one of the causes below is usually
 
 The Planner has filter options that control what's displayed. A highlighted filter indicator means filters are currently active. If **Remember filter selections** is enabled in [**Settings → Preferences**](https://app.heliumedu.com/settings/preferences), filters from a previous session may still be in effect. Verify that the type of item you're looking for (Assignments, Class Schedules, Events, or External Calendars) is selected in the **Types** section.
 
-The **Status** filters apply only to assignments.
+The **Status** filters apply only to assignments. **Overdue** shows assignments that aren't complete and are past due: an assignment is overdue as soon as its due time passes (its end time, if **Show end** is checked), and an all-day assignment once its last day is over. The [Helium API](/support/sync-and-integration/using-the-helium-api/)'s overdue filter works the same way.
+
+The home screen [**Agenda** widget](/support/getting-started/getting-the-helium-app-ios-android-and-web/#home-screen-widgets) groups assignments by day instead: its **Overdue** section lists incomplete assignments due on earlier days, and anything due today stays under **Today** until midnight, even after its time has passed.
 
 ### Hidden Class Group
 

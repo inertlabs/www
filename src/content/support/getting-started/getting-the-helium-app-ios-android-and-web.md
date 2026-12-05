@@ -3,7 +3,7 @@ title: Getting the Helium App (iOS, Android, and Web)
 description: "Get Helium on iOS, Android, and the web — install steps for each platform, home screen widgets, and how your data syncs automatically across every device."
 category: getting-started
 publishedDate: 2026-05-19
-updatedDate: 2026-11-21
+updatedDate: 2026-12-05
 ---
 
 Helium is available as a native app for iOS and Android, and also runs in any modern web browser. Your data syncs automatically across all platforms. See [Using Helium on More Than One Device](/support/sync-and-integration/using-helium-on-more-than-one-device/).
@@ -28,7 +28,7 @@ No installation is required to use Helium in a browser. Visit [**app.heliumedu.c
 
 ## Home Screen Widgets
 
-The **Agenda** widget shows what's due without opening the app: overdue assignments, everything due today, and what's coming up over the next 7 days. Check an assignment's box to mark it complete, or click an assignment to open it in Helium.
+The **Agenda** widget shows what's due without opening the app: overdue assignments, everything due today, and what's coming up over the next 7 days. Check an assignment's box to mark it complete, or click an assignment to open it in Helium. See [Why Items Aren't Showing on the Planner](/support/calendar-and-schedule/why-items-arent-showing-on-the-planner/#filters) for how the widget's **Overdue** and **Today** sections differ from the Planner's **Overdue** filter.
 
 > **Note:** Changes made on the web or another device won't appear until you reopen Helium on the device with the widget, so it can refresh.
 
