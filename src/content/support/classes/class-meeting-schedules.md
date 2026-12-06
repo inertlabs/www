@@ -57,7 +57,7 @@ A week rotation has the class meet **every other week**, alternating by calendar
   4. Set **Week A begins on** to the date the first week of the rotation starts, so Helium knows which calendar week is which
   5. Click **Save**
 
-> **Note:** Helium counts forward from the **Week A begins on** date — that week is A, the next is B, and so on. Set it to the first day of the earliest week your rotation is "on," per your school's calendar. If the Planner shows the pattern flipped after you save, shift the anchor one week.
+> **Note:** Helium counts forward from the **Week A begins on** date — that week is A, the next is B, and so on. Set it to the first day of the earliest week your rotation is "on," per your school's calendar. If the Planner shows the pattern flipped after you save, move **Week A begins on** one week later or earlier.
 
 If your "A" and "B" weeks have _different_ day patterns, set up a separate schedule for each — one for Week A and one for Week B.
 

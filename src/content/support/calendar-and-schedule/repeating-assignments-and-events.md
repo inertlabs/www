@@ -20,18 +20,18 @@ A monthly repeat on the 29th, 30th, or 31st skips months without that day, unles
 
 ## Completing and Grading
 
-You complete each occurrence of a repeating assignment on its own, then grade it like any assignment. Completing one makes it a separate assignment, and the other occurrences carry on. Your class's assignment counts include every occurrence.
+You complete each occurrence of a repeating assignment on its own, then grade it like any assignment. Completing one doesn't change the others. Your class's assignment counts include every occurrence.
 
 ## Changing or Deleting Repeating Items
 
 When you edit, move, or delete a repeating item, choose whether the change is for this one or all of them. Changing the **Repeat** settings always changes all of them.
 
   * **This occurrence** changes only that one, and it keeps its reminders
-  * **All occurrences** changes all of them. Occurrences you've already completed or changed on their own are separate now, so changing or deleting all of them leaves those as they are
+  * **All occurrences** changes all of them, except ones you've already completed or changed on their own
 
 A repeat doesn't skip holidays or cancelled classes. To skip one, delete that occurrence and choose **This occurrence**.
 
-A repeat the **Repeat** options can't show, like some imported from another calendar, appears as **Custom**, with how it repeats shown beneath. You can still edit or delete the item, or choose a new repeat to replace it.
+If an item repeats in a way the **Repeat** options can't show, like some items imported from another calendar, **Repeat** shows **Custom**, with how it repeats underneath. You can still edit or delete the item, or choose a new repeat to replace it.
 
 ## Related Articles
 

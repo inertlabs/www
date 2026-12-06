@@ -55,7 +55,7 @@ For weighted classes, each category's hypothetical grade averages your existing 
 
 Calculates the exact score you need on a single remaining assignment to reach your desired class grade.
 
-It assumes the rest of your ungraded work scores where your grades stand now, the same starting point as **What Could I Get?**. Once something in the class is graded, enter the score it gives you there and the projected grade lands on your target.
+It assumes the rest of your ungraded work scores where your grades stand now, the same starting point as **What Could I Get?**.
 
 ### Requirements
 
