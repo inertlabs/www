@@ -3,7 +3,7 @@ title: Sharing Classes
 description: "Share a class or a whole Class Group with a link or a file, so others can add a copy to their own Helium without sensitive data (grades, completion, priorities, notes, reminders, attachments)."
 category: classes
 publishedDate: 2026-12-03
-updatedDate: 2026-12-03
+updatedDate: 2026-12-07
 ---
 
 ## Overview
@@ -17,7 +17,7 @@ It's shared without sensitive data (grades, completion, priorities, notes, remin
   1. Open [**Classes**](https://app.heliumedu.com/classes) and click the share icon next to the group
   2. Pick a group or class
   3. Turn on **Sharing**
-  4. Copy the link, or share it
+  4. Click **Copy Link**, then send the link to whoever you're sharing with
 
 Turn **Sharing** off to stop the link from working, and back on to restore the same link. **Rotate** replaces it with a new one, so the old link stops working. Copies already added aren't affected.
 
