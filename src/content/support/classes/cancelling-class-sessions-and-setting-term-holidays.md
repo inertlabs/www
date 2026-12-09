@@ -36,7 +36,7 @@ To manage multiple cancellations, or to remove a previously cancelled date:
 **Holidays & Breaks** are set at the Class Group level and apply automatically to every class in that group. Use this for any term-wide date that school is not in session.
 
   1. Open [**Classes**](https://app.heliumedu.com/classes)
-  2. Open the class group dropdown and click the edit (pencil) icon next to the group, or select **Add Group**
+  2. Open the class group dropdown and click the edit (pencil) icon next to the group, or select **Add group**
   3. Click **Holidays & Breaks**
   4. Click the **+** button to add a date, or click the delete icon next to a date to remove it
   5. Click **Save**, then click **Save** on the group

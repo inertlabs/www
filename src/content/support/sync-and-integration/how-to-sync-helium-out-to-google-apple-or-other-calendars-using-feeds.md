@@ -3,7 +3,7 @@ title: How to Sync Helium out to Google, Apple, or Other Calendars Using Feeds
 description: "Share your Helium assignments, class schedules, and events to Google Calendar, Apple Calendar, or any other calendar app via Feeds."
 category: sync-and-integration
 publishedDate: 2026-05-19
-updatedDate: 2026-12-07
+updatedDate: 2026-12-09
 ---
 
 ## Overview
@@ -15,8 +15,8 @@ You can share your Helium schedules with external calendar applications using Fe
 ## Find & Enable Your Feed URLs
 
   1. Open [**Settings → Feeds**](https://app.heliumedu.com/settings/feeds)
-  2. If Feeds are not yet enabled, click **Enable**
-  3. Helium generates feed URLs for:
+  2. If **Feeds** is off, turn it on
+  3. Helium has a feed URL for:
      * Everything
      * Assignments
      * Class Schedules
@@ -31,9 +31,9 @@ For instructions on how to add a feed URL to a specific calendar application, se
 
   * External applications can only **display** Helium calendars through this method; they cannot edit Helium data
   * Your calendar app checks your feeds on its own schedule, so new items and changes, like an updated due date, can take some time to show up there
-  * Feeds are disabled by default to protect your privacy
+  * Feeds are off by default for privacy. Turn **Feeds** off to stop your Feed URLs from working, and back on to restore the same URLs
   * Classes in a group with **Hide this group's classes and assignments from the Planner and Resources** checked, and their assignments, are left out of the feeds
-  * Keep your private feed URLs secret. If a feed URL is ever compromised, disabling and re-enabling Feeds will regenerate their URLs
+  * Keep your Feed URLs secret. If they're no longer private, click **Rotate** to replace them with new ones, so the old URLs stop working and you'll need to subscribe again with the new ones
 
 ## Related Articles
 
