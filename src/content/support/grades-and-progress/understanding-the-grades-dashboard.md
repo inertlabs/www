@@ -3,7 +3,7 @@ title: Understanding the Grades Dashboard
 description: "What the widgets on your Helium Grades dashboard are showing you — your overall grade and GPA, at-risk classes, progress vs. pace, ungraded work, and grade trends."
 category: grades-and-progress
 publishedDate: 2026-05-19
-updatedDate: 2026-11-29
+updatedDate: 2026-12-09
 ---
 
 The Grades dashboard surfaces four summary widgets — **Overall Grade**, **Progress vs. Pace**, **At-Risk Classes**, and **Pending Impact** — at the top of the page, followed by a grade trend graph and a per-class breakdown.
@@ -31,9 +31,11 @@ Click the widget to scroll to and expand the first at-risk class in the list bel
   * **Work** — the percentage of assignments completed in the current Class Group
   * **Time** — the percentage of the Class Group's date range that has elapsed
 
-A status badge of _Ahead_, _On Track_, or _Behind_ compares the two. The gap must exceed the tolerance threshold in either direction before the status switches from _On Track_. Before the term starts with nothing completed yet, or while the group has no assignments, the badge reads _Warming Up_. Once the term is over and all your work is complete, it reads _All Done_.
+A status badge of _Ahead_, _On Track_, or _Behind_ compares the two. The status stays _On Track_ while your work is within the on-track tolerance of the time elapsed, in either direction. Before the term starts with nothing completed yet, or while the group has no assignments, the badge reads _Warming Up_. Once the term is over and all your work is complete, it reads _All Done_.
 
 ### Adjusting the On-Track Tolerance
+
+The same tolerance sets how far above your at-risk threshold the **Overall Grade** shows as a warning.
 
   1. Open [**Settings → Preferences**](https://app.heliumedu.com/settings/preferences)
   2. Set the **On-track tolerance (%)** value
