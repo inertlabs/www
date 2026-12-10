@@ -3,7 +3,7 @@ title: Re-Importing the "Example Schedule"
 description: "Bring back Helium's example schedule after clearing it, or remove it if you want to start with an empty account."
 category: import-export-and-backup
 publishedDate: 2026-05-19
-updatedDate: 2026-11-29
+updatedDate: 2026-12-10
 ---
 
 ## Overview
@@ -13,7 +13,7 @@ When you first create a Helium account, an example schedule is automatically add
   1. Open [**Settings → Import/Export**](https://app.heliumedu.com/settings/import-export)
   2. Scroll down to **Example Schedule** and click **Re-Import Example Schedule**
 
-The example data will be imported alongside your existing data in separate groups — it won't overwrite anything already in your account.
+The example data will be imported alongside your existing data, in its own [term](/support/classes/setting-up-and-managing-classes/#terms) and Resource Groups — it won't overwrite anything already in your account.
 
 ## Clearing the Example Schedule
 

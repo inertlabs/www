@@ -3,7 +3,7 @@ title: Using Resources to Track Study Materials
 description: "Track textbooks, software, websites, and other study materials in Helium, organized alongside the classes that use them."
 category: notebook
 publishedDate: 2026-05-19
-updatedDate: 2026-11-29
+updatedDate: 2026-12-10
 ---
 
 The [**Resources**](https://app.heliumedu.com/resources) screen lets you track textbooks, software, websites, and any other study materials associated with your classes. Resources are organized into **Resource Groups** — for example, you could group them by term, category, etc.
@@ -39,6 +39,6 @@ To download a resource's attachments without opening it, click the paperclip on 
 
 Deleting a resource also deletes its note and attachments. Deleting a Resource Group deletes every resource in it, along with their notes and attachments.
 
-## Resources and Hidden Class Groups
+## Resources and Hidden Terms
 
-Classes in a hidden Class Group don't show on a resource's card or in its **Classes** field. The link isn't removed, and it shows again when you un-hide the group. See [Setting Up and Managing Classes](/support/classes/setting-up-and-managing-classes/).
+Classes in a hidden [term](/support/classes/setting-up-and-managing-classes/#terms) don't show on a resource's card or in its **Classes** field. The link isn't removed, and it shows again when you un-hide the term. See [Setting Up and Managing Classes](/support/classes/setting-up-and-managing-classes/).

@@ -3,7 +3,7 @@ title: Importing & Exporting Your Data
 description: "Import and export your Helium data to back up, restore, or transfer your schedule between accounts."
 category: import-export-and-backup
 publishedDate: 2026-05-19
-updatedDate: 2026-12-03
+updatedDate: 2026-12-10
 ---
 
 ## Overview
@@ -21,10 +21,10 @@ Helium lets you export your data as a JSON file, which can be used to archive yo
 
   1. Open [**Settings → Import/Export**](https://app.heliumedu.com/settings/import-export)
   2. Click **Choose** and select your backup file
-  3. Under **Import into**, keep **Create new groups**, or pick an existing group to add the file's classes to it
+  3. Under **Import into**, keep **Create new terms**, or pick an existing [term](/support/classes/setting-up-and-managing-classes/#terms) to add the file's classes to it
   4. Click **Import**
 
-Imported data is added alongside what's already in your account — in new groups, or in the group you picked — and does not overwrite anything.
+Imported data is added alongside what's already in your account — in new terms, or in the term you picked — and does not overwrite anything.
 
 ## Importing a Calendar (.ics) File
 
@@ -34,7 +34,7 @@ You can also import a calendar (`.ics`) file — for example, one exported from 
   2. Click **Choose** and select your `.ics` file
   3. Under **Import into**, pick where the entries should go:
      * A class — each entry becomes an assignment in that class
-     * **Create a new class** — a class is created in that group, and each entry becomes an assignment in it
+     * **Create a new class** — a class is created in that term, and each entry becomes an assignment in it
      * **Import as Events** — each entry is added to your Planner as an Event, not tied to a class
   4. Click **Import**
 
@@ -44,7 +44,7 @@ A calendar only carries your schedule and due dates, so imported assignments sta
 
 ## Sharing a Class
 
-To give others a copy of a class or group without sensitive data (grades, completion, priorities, notes, reminders, attachments), share it with a link or a file instead of a backup. See [Sharing Classes](/support/classes/sharing-classes/).
+To give others a copy of a class or term without sensitive data (grades, completion, priorities, notes, reminders, attachments), share it with a link or a file instead of a backup. See [Sharing Classes](/support/classes/sharing-classes/).
 
 ## Moving Data to Another Account
 

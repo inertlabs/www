@@ -3,7 +3,7 @@ title: Why Items Aren't Showing on the Planner
 description: "Troubleshoot missing assignments, events, class schedules, and External Calendars on your Helium Planner — common causes and fixes."
 category: calendar-and-schedule
 publishedDate: 2026-05-19
-updatedDate: 2026-12-05
+updatedDate: 2026-12-10
 ---
 
 If something isn't appearing on your Planner, one of the causes below is usually responsible. The first three apply to anything that can show on the Planner; the later sections cover what's specific to each item type.
@@ -18,9 +18,9 @@ The **Status** filters apply only to assignments. **Overdue** shows assignments 
 
 The home screen [**Agenda** widget](/support/getting-started/getting-the-helium-app-ios-android-and-web/#home-screen-widgets) groups assignments by day instead: its **Overdue** section lists incomplete assignments due on earlier days, and anything due today stays under **Today** until midnight, even after its time has passed.
 
-### Hidden Class Group
+### Hidden Term
 
-A hidden Class Group hides all of its class schedules and assignments. In [**Classes**](https://app.heliumedu.com/classes), a hidden group shows a closed eye icon. To show it again, edit the group and uncheck **Hide this group's classes and assignments from the Planner and Resources**.
+A hidden [term](/support/classes/setting-up-and-managing-classes/#terms) hides all of its class schedules and assignments. In [**Classes**](https://app.heliumedu.com/classes), a hidden term shows a closed eye icon. To show it again, edit the term and uncheck **Hide this term's classes and assignments from the Planner and Resources**.
 
 ### Wrong View
 
@@ -30,7 +30,7 @@ The **Todos** view displays only Assignments. Events, Class Schedules, and Exter
 
 ### Date Range
 
-The **Todos** view covers the dates of your groups. An assignment dated outside all of them still appears on calendar views but not in **Todos**. Check your groups' dates in [**Classes**](https://app.heliumedu.com/classes).
+The **Todos** view covers the dates of your terms. An assignment dated outside all of them still appears on calendar views but not in **Todos**. Check your terms' dates in [**Classes**](https://app.heliumedu.com/classes).
 
 ## Class Schedules
 

@@ -3,10 +3,10 @@ title: Cancelling Class Sessions and Setting Term Holidays
 description: "Skip individual class sessions or block out term-wide holidays so your Helium schedule reflects when class actually meets."
 category: classes
 publishedDate: 2026-05-19
-updatedDate: 2026-11-29
+updatedDate: 2026-12-10
 ---
 
-Helium provides two ways to exclude dates from a class's recurring schedule: **Cancellations** for individual sessions of a single class, and **Holidays & Breaks** for term-wide dates that apply to every class in a Class Group.
+Helium provides two ways to exclude dates from a class's recurring schedule: **Cancellations** for individual sessions of a single class, and **Holidays & Breaks** for dates that apply to every class in a [term](/support/classes/setting-up-and-managing-classes/#terms).
 
 ## Cancellations
 
@@ -33,13 +33,13 @@ To manage multiple cancellations, or to remove a previously cancelled date:
 
 ## Holidays & Breaks
 
-**Holidays & Breaks** are set at the Class Group level and apply automatically to every class in that group. Use this for any term-wide date that school is not in session.
+**Holidays & Breaks** are set at the term level and apply automatically to every class in that term. Use this for any term-wide date that school is not in session.
 
   1. Open [**Classes**](https://app.heliumedu.com/classes)
-  2. Open the class group dropdown and click the edit (pencil) icon next to the group, or select **Add group**
+  2. Open the term menu and click the edit (pencil) icon next to the term, or select **Add term**
   3. Click **Holidays & Breaks**
   4. Click the **+** button to add a date, or click the delete icon next to a date to remove it
-  5. Click **Save**, then click **Save** on the group
+  5. Click **Save**, then click **Save** on the term
 
 ## What Is Not Affected
 

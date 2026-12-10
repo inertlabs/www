@@ -3,7 +3,7 @@ title: Grade Calculator
 description: "Use Helium's Grade Calculator to project your overall grade or term GPA with hypothetical scores, or find out exactly what you need on a final assignment to hit your target."
 category: grades-and-progress
 publishedDate: 2026-05-19
-updatedDate: 2026-11-30
+updatedDate: 2026-12-10
 ---
 
 ## How to Open the Grade Calculator
@@ -18,7 +18,7 @@ The top of the dialog shows the class's grade, with its letter grade, and its gr
 
 ## Class Grade or Term GPA
 
-Once the class's group has a [grade scale](/support/grades-and-progress/choosing-a-grade-scale/), use **Calculate for** to switch both tabs between **Class grade** and **Term GPA**. Term GPA also needs credits on the class; until it has them, the dialog says so. See [Tracking Your GPA](/support/grades-and-progress/tracking-your-gpa/) to add them.
+Once the class's [term](/support/classes/setting-up-and-managing-classes/#terms) has a [grade scale](/support/grades-and-progress/choosing-a-grade-scale/), use **Calculate for** to switch both tabs between **Class grade** and **Term GPA**. Term GPA also needs credits on the class; until it has them, the dialog says so. See [Tracking Your GPA](/support/grades-and-progress/tracking-your-gpa/) to add them.
 
 ---
 

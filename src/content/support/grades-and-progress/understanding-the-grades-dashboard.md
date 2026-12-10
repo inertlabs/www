@@ -3,14 +3,14 @@ title: Understanding the Grades Dashboard
 description: "What the widgets on your Helium Grades dashboard are showing you — your overall grade and GPA, at-risk classes, progress vs. pace, ungraded work, and grade trends."
 category: grades-and-progress
 publishedDate: 2026-05-19
-updatedDate: 2026-12-09
+updatedDate: 2026-12-10
 ---
 
 The Grades dashboard surfaces four summary widgets — **Overall Grade**, **Progress vs. Pace**, **At-Risk Classes**, and **Pending Impact** — at the top of the page, followed by a grade trend graph and a per-class breakdown.
 
 ## Overall Grade
 
-**Overall Grade** shows the current Class Group's grade and its trend. Once the group has a grade scale and a class with credits has a grade, your **GPA** shows below it. Once more than one term counts, or you've added prior credits from your transcript, **All** shows too: your GPA across terms on the same grade scale. If something isn't counted, click the info icon to see why. See [Tracking Your GPA](/support/grades-and-progress/tracking-your-gpa/).
+**Overall Grade** shows the current [term](/support/classes/setting-up-and-managing-classes/#terms)'s grade and its trend. Once the term has a grade scale and a class with credits has a grade, your **GPA** shows below it. Once more than one term counts, or you've added prior credits from your transcript, **All** shows too: your GPA across terms on the same grade scale. If something isn't counted, click the info icon to see why. See [Tracking Your GPA](/support/grades-and-progress/tracking-your-gpa/).
 
 ## At-Risk Classes
 
@@ -28,10 +28,10 @@ Click the widget to scroll to and expand the first at-risk class in the list bel
 
 **Progress vs. Pace** compares how much of your work has been completed to how much of the term has elapsed. Two bars show:
 
-  * **Work** — the percentage of assignments completed in the current Class Group
-  * **Time** — the percentage of the Class Group's date range that has elapsed
+  * **Work** — the percentage of assignments completed in the current term
+  * **Time** — the percentage of the term's date range that has elapsed
 
-A status badge of _Ahead_, _On Track_, or _Behind_ compares the two. The status stays _On Track_ while your work is within the on-track tolerance of the time elapsed, in either direction. Before the term starts with nothing completed yet, or while the group has no assignments, the badge reads _Warming Up_. Once the term is over and all your work is complete, it reads _All Done_.
+A status badge of _Ahead_, _On Track_, or _Behind_ compares the two. The status stays _On Track_ while your work is within the on-track tolerance of the time elapsed, in either direction. Before the term starts with nothing completed yet, or while the term has no assignments, the badge reads _Warming Up_. Once the term is over and all your work is complete, it reads _All Done_.
 
 ### Adjusting the On-Track Tolerance
 
@@ -43,7 +43,7 @@ The same tolerance sets how far above your at-risk threshold the **Overall Grade
 
 ## Pending Impact
 
-**Pending Impact** shows the total number of ungraded assignments in the current Class Group. The first badge with the class name shows the total number in that class, and the second badge below it shows the single assignment in that class that will have the most impact on your overall grade, marked with a lightning bolt. In a class without category weights, it's the one due earliest. When more than one class has ungraded work, click the first badge to cycle through the others.
+**Pending Impact** shows the total number of ungraded assignments in the current term. The first badge with the class name shows the total number in that class, and the second badge below it shows the single assignment in that class that will have the most impact on your overall grade, marked with a lightning bolt. In a class without category weights, it's the one due earliest. When more than one class has ungraded work, click the first badge to cycle through the others.
 
 ## Grade Trend Graph
 
@@ -57,7 +57,7 @@ Once more than one term has a GPA, or you've added prior credits, select **GPA A
 
 ### Auto-adjust to graded range
 
-Check **Auto-adjust to graded range** to zoom the graph's X-axis to just the date range of your graded assignments, rather than spanning the full class group date range. This can make grade trends easier to read when grading is clustered within a shorter period. In **GPA Across Terms**, it shows only the terms that have a GPA.
+Check **Auto-adjust to graded range** to zoom the graph's X-axis to just the date range of your graded assignments, rather than spanning the term's full date range. This can make grade trends easier to read when grading is clustered within a shorter period. In **GPA Across Terms**, it shows only the terms that have a GPA.
 
 ### Grade Calculator
 

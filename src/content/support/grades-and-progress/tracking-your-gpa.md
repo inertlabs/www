@@ -3,10 +3,10 @@ title: Tracking Your GPA
 description: "How Helium calculates your GPA for each term and across all terms, and how to turn it on with credits once your classes have a grade scale."
 category: grades-and-progress
 publishedDate: 2026-11-12
-updatedDate: 2026-11-20
+updatedDate: 2026-12-10
 ---
 
-Helium calculates a GPA for each Class Group once it has a grade scale and a class with credits has a grade. It shows in the **Overall Grade** widget on the [**Grades**](https://app.heliumedu.com/grades) page. To choose your school's scale, see [Choosing a Grade Scale](/support/grades-and-progress/choosing-a-grade-scale/).
+Helium calculates a GPA for each [term](/support/classes/setting-up-and-managing-classes/#terms) once it has a grade scale and a class with credits has a grade. It shows in the **Overall Grade** widget on the [**Grades**](https://app.heliumedu.com/grades) page. To choose your school's scale, see [Choosing a Grade Scale](/support/grades-and-progress/choosing-a-grade-scale/).
 
 ## Adding Credits
 
@@ -23,7 +23,7 @@ Credits decide how much each class counts toward your GPA. A class with no credi
 
 ## GPA Across All Terms
 
-The **Overall Grade** widget also shows **All**, your GPA across every group on the same grade scale as your most recent group that has one, weighted by credits, plus any prior credits. The example schedule isn't included. **All** shows once more than one group counts toward it, or once you add prior credits.
+The **Overall Grade** widget also shows **All**, your GPA across every term on the same grade scale as your most recent term that has one, weighted by credits, plus any prior credits. The example schedule isn't included. **All** shows once more than one term counts toward it, or once you add prior credits.
 
 ### Adding Prior Credits
 
@@ -33,7 +33,7 @@ If you started using Helium partway through your degree, add the credits and GPA
   2. Set **Prior credits** and **Prior GPA**
   3. Click **Save**
 
-Prior credits count toward **All** at your prior GPA, like one more term on its grade scale. They don't change any term's GPA, and they don't count until a group has a grade scale. Until a class with credits is graded, **All** shows your prior GPA.
+Prior credits count toward **All** at your prior GPA, like one more term on its grade scale. They don't change any term's GPA, and they don't count until a term has a grade scale. Until a class with credits is graded, **All** shows your prior GPA.
 
 ## Related Articles
 

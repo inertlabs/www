@@ -27,7 +27,7 @@ These Terms of Service ("Terms") are an agreement between you and Inert Labs, LL
 
 You retain ownership of the content you submit to the Service (such as classes, assignments, grades, attachments, and calendar data). You grant us a limited license to host, process, transmit, and display that content solely to operate and improve the Service.
 
-When you share a class or group, you let anyone with its link copy it into their own account. Their copy is theirs and is not affected by later changes, turning sharing off, or replacing the link. Only share content you have the right to share.
+When you share a class or term, you let anyone with its link copy it into their own account. Their copy is theirs and is not affected by later changes, turning sharing off, or replacing the link. Only share content you have the right to share.
 
 ## 5. Privacy and Communications
 
