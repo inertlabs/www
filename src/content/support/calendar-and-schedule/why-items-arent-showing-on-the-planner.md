@@ -44,9 +44,9 @@ Class Schedules are generated only for dates within the class's start and end da
 
 ## External Calendars
 
-### Show on Calendar Toggle
+### Enabled Toggle
 
-Each external calendar has a **Show on calendar** toggle. If it's off, the calendar won't appear on the Planner. Find your calendar in [**Settings → External Calendars**](https://app.heliumedu.com/settings/external-calendars) and make sure the toggle is on.
+Each external calendar has an **Enabled** toggle. If it's off, Helium stops syncing the calendar, so it won't appear on the Planner. Find your calendar in [**Settings → External Calendars**](https://app.heliumedu.com/settings/external-calendars) and make sure the toggle is on.
 
 If the toggle keeps turning itself off, something is likely wrong with the calendar itself — Helium automatically disables a calendar when it encounters recurring errors with the URL source.
 

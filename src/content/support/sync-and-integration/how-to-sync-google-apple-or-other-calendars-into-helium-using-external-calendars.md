@@ -19,7 +19,7 @@ Helium can display calendars from other services (including your school) alongsi
   3. Enter a **Name** for the calendar
   4. Paste your iCal/ICS **URL**
   5. Choose a **Color** for how events from this calendar will appear
-  6. Toggle **Show on calendar** to control whether it displays on your Planner
+  6. Leave **Enabled** on to sync the calendar to your Planner, or turn it off to stop syncing it
   7. Click **Save**
 
 ## Important Notes
