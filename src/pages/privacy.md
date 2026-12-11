@@ -3,7 +3,7 @@ title: 'Privacy Policy'
 layout: '~/layouts/MarkdownLayout.astro'
 ---
 
-_Last updated December 3, 2026_
+_Last updated December 11, 2026_
 
 This Privacy Policy describes how Inert Labs, LLC ("Inert Labs," "we," "us," or "our") collects, uses, and shares information when you use Helium, including our website, mobile applications, and related services (collectively, the "Services").
 
@@ -35,7 +35,7 @@ Helium is open source. Our code is publicly available at [github.com/inertlabs](
 
 When you enable private calendar feeds, your calendar data (events, class schedules, and assignments with their details, such as completion and grades) becomes accessible to anyone with the unique feed URL. Treat these URLs as confidential.
 
-When you turn on sharing for a class or term, anyone signed in to Helium with its link can see it and add a copy to their own planner. That includes its title, dates and days off, room or online, credits, website, color, grade scale, teacher name and email, class schedules, categories and their weights, assignments (titles, dates, and times), the resources linked to it (titles, websites, and prices), and your time zone. It does not include sensitive data (grades, completion, priorities, notes, reminders, attachments), or your username and email. Treat these links like the content they share.
+When you turn on sharing for a class or term, anyone signed in to Helium with its link can see it and add a copy to their own planner. That includes its title, dates and days off, room or online, credits, website, color, grade scale, teacher name and email, class schedules, categories and their weights, assignments (titles, dates, and times), the resources linked to it or its assignments (titles, websites, and prices, and their groups' titles), and your time zone. It does not include sensitive data (grades, completion, priorities, notes, reminders, attachments), or your username and email. Treat these links like the content they share.
 
 ## 4. Data Storage and Security
 

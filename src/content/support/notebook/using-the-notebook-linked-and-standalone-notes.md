@@ -3,7 +3,7 @@ title: "Using the Notebook: Linked and Standalone Notes"
 description: "Write notes on their own or linked to a class, assignment, event, or resource, find notes that seem to be missing, and how auto-save works."
 category: notebook
 publishedDate: 2026-05-19
-updatedDate: 2026-12-10
+updatedDate: 2026-12-11
 ---
 
 Notes in Helium can exist on their own or be linked to a Class, Assignment, Event, or Resource.
@@ -27,7 +27,7 @@ A standalone note isn't attached to anything — use it for general notes, brain
 The Notebook has filters that may hide some notes. If you're missing a note:
 
   * **Check your type filters:** Click the filter icon and make sure the relevant type (Assignments, Classes, Events, Resources, or Standalone) is selected.
-  * **Check your class filters:** If you have picked classes under **Classes** in the filter menu, only notes for those classes and their assignments and resources show, along with event and standalone notes, which aren't tied to a class.
+  * **Check your class filters:** If you have picked classes under **Classes** in the filter menu, only notes for those classes and their assignments and resources show, along with event notes, standalone notes, and notes for resources with no classes, which aren't tied to a class.
   * **Check "Hide notes linked to hidden terms and groups":** If this option is enabled in the filter menu, notes linked to items in hidden [terms](/support/classes/setting-up-and-managing-classes/#terms) or Resource Groups won't appear.
   * **Search by title or content:** The search bar matches note titles and the name of the linked item. To also match text inside your notes, click the **Also search note content** button in the search bar.
 

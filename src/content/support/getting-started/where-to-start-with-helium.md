@@ -3,7 +3,7 @@ title: Where to Start with Helium
 description: "Set up Helium for a new term step by step, or let an AI assistant set it up from your syllabi — two ways to get started."
 category: getting-started
 publishedDate: 2026-05-19
-updatedDate: 2026-12-10
+updatedDate: 2026-12-11
 ---
 
 There are two ways to set up Helium for a new [term](/support/classes/setting-up-and-managing-classes/#terms). Pick whichever fits how you like to work — both end with the same well-organized planner.
@@ -72,7 +72,7 @@ Before doing anything:
 2. Find the section titled "Bulk import via /importexport/import/" and read it in its entirety. This section is the source of truth for what the bulk endpoint accepts — its request example, every field's purpose and format, and its constraints. This is the ONLY import mechanism you will use.
    The same docs page also documents per-entity API routes (GET/POST/PUT for course_groups, courses, course_schedules, homework, and so on, grouped under planner.* tags further down the page). These are useful as REFERENCE for what each entity's fields look like. They are NOT an import path. Do not generate a sequence of API calls against them, do not assume the user will run any HTTP requests, and do not let a per-entity request example mislead you about how the import works.
 3. The docs are long and may be truncated, paginated, or summarized in your view — if any of the sections named above are not fully present, fetch the rest before continuing. A partial read is worse than no read; it produces output that looks plausible but isn't valid.
-4. Read the section titled "Vocabulary (wire format vs. user-facing terms)" in full. The wire-format names you must use in the JSON (course_group, homework, resource, and so on) do not match the words a syllabus uses. Map syllabus language to wire-format keys via this table before generating.
+4. Read the section titled "Vocabulary" in full. The wire-format names you must use in the JSON (course_group, course, homework, and so on) do not match the words a syllabus uses. Map syllabus language to wire-format keys via this table before generating.
 5. Do not rely on prior knowledge of Helium. Confirm every field name, encoding, and relationship against the docs you just read.
 
 After reading the sections above in full, tell the user you're ready and ask them to attach their source material — course syllabi, or an `.ics` file exported from another app. They can include every class for the term in a single conversation; you do not need them one at a time. An `.ics` file is source material to convert, not a file to upload as-is in this workflow: read its entries and fold them into the JSON you produce, and use the interview below to fill in what an `.ics` cannot carry — grading categories and weights, meeting schedules, and credits. Ask which class each `.ics` file is for when it isn't clear.
@@ -91,6 +91,7 @@ Then interview the user about anything the syllabi do not make explicit. The pri
   - The days and last date of recurring work, like weekly problem sets, when the syllabus doesn't list its dates — then make it one assignment with a `recurrence_rule` (see Homework's `recurrence_rule` in the docs) rather than one per date
   - Time-of-day for assignments that say only "due in class" or "due that week"
   - Grading scheme — weighted categories with their weights, or total-points
+  - Textbooks, software, supplies, and links (e.g., the school's learning platform, a publisher's homework site) each course uses, including ones the syllabus doesn't list, whether the user already has them, and which assignments use them — as `resource_groups` and `resources`, linked to their courses and assignments
   - Anything else in the syllabi that could be read more than one way
 
 When you have everything you need:

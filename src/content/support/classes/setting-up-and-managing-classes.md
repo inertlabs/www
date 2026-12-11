@@ -3,7 +3,7 @@ title: Setting Up and Managing Classes
 description: "Add classes, set meeting schedules, configure grading categories, and organize them by term — the foundation of how Helium tracks your academic life."
 category: classes
 publishedDate: 2026-05-19
-updatedDate: 2026-12-10
+updatedDate: 2026-12-11
 ---
 
 In Helium, your academic life is organized around **Terms** and **Classes**. Setting up your classes correctly is what makes grades, assignments, and your recurring schedule all work together. Assignments belong to a class, so at least one class has to exist before you can add one.
@@ -13,7 +13,7 @@ In Helium, your academic life is organized around **Terms** and **Classes**. Set
 A term holds your classes for a period of any length, like a semester, quarter, school year, or summer session. Before adding classes, you need at least one term to hold them. A term sets the overall date range for its classes.
 
   1. Open [**Classes**](https://app.heliumedu.com/classes)
-  2. Click the term menu at the top and select **Add term**
+  2. Click **Add term** in the term menu
   3. Fill in the term details:
      * **Title** — e.g., "Fall 2025," "Spring Term," "2025-26 School Year"
      * **From / To** — the start and end dates of the term

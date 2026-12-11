@@ -3,7 +3,7 @@ title: Planner Views, and Changing Your Default
 description: "Switch between Month, Week, 3-Day, Day, Agenda, and Todos views in the Helium Planner, and pick which one opens by default."
 category: calendar-and-schedule
 publishedDate: 2026-05-19
-updatedDate: 2026-11-21
+updatedDate: 2026-12-11
 ---
 
 ## Available Views
@@ -17,7 +17,7 @@ Helium offers six Planner display options:
   * **Agenda** — Similar to Week, but displays items as a list instead of a time-grid
   * **Todos** — Displays only Assignments; Events, External Calendars, and Class Schedules are not shown in this view
 
-In **Todos**, click an assignment's paperclip to download its attachments, including those from its class and resources, or its book icon to open its resources' websites.
+In **Todos**, click an assignment's paperclip to download its attachments, including those from its class and resources. Its links button on the Planner opens its class website and resources; see [Using Resources to Track Study Materials](/support/notebook/using-resources-to-track-study-materials/#using-resources-on-assignments).
 
 ## Month View on Mobile
 
