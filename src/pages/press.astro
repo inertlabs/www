@@ -26,8 +26,10 @@ const facts = [
   { label: 'Publisher', value: 'Inert Labs, LLC' },
 ];
 
-const boilerplate =
-  "Helium is a free, open-source student planner for iOS, Android, and the web. It keeps color-coded classes, assignments, notes, and grades in one place, does the math, and then gets out of the way. Students see whether they're keeping pace, which classes need attention, their GPA, and exactly what they need on the final. It follows the schedules real schools run on, from A/B days to rotating cycles. A shared link puts a class's schedule and assignments in the planner of a classmate also taking it. Free and actively developed since 2009, with no ads and no paid upgrades.";
+const boilerplate = [
+  "Helium is a free, open-source student planner for iOS, Android, and the web. It keeps color-coded classes, assignments, notes, and grades in one place, does the math, and then gets out of the way. Students see whether they're keeping pace, which classes need attention, their GPA, and exactly what they need on the final.",
+  "It follows the schedules real schools run on, from A/B days to rotating cycles. A shared link puts a class's schedule and assignments straight into a classmate's planner. Free and actively developed since 2009, with no ads and no paid upgrades.",
+];
 
 const logos = [
   {
@@ -50,7 +52,7 @@ const logos = [
   },
   {
     title: 'Social Card',
-    description: 'For Twitter, Facebook, and LinkedIn previews.',
+    description: 'For link previews on social media and in messaging apps.',
     file: '/press/logos/helium-og-card.png',
     width: 1200,
     height: 630,
@@ -177,7 +179,9 @@ const tabletShots = [
       }}
     />
     <div class="relative rounded-xl border border-gray-200 dark:border-slate-700 bg-white dark:bg-slate-900 p-6 pr-16 shadow-sm">
-      <p id="boilerplate-text" class="text-default dark:text-slate-200 leading-relaxed">{boilerplate}</p>
+      <div id="boilerplate-text" class="space-y-4 text-default dark:text-slate-200 leading-relaxed">
+        {boilerplate.map((paragraph) => <p>{paragraph}</p>)}
+      </div>
       <button
         type="button"
         data-copy-target="boilerplate-text"
@@ -230,7 +234,7 @@ const tabletShots = [
           const targetId = button.dataset.copyTarget;
           if (!targetId) return;
           const target = document.getElementById(targetId);
-          const text = target?.textContent?.trim() ?? '';
+          const text = target?.innerText.trim() ?? '';
           if (!text) return;
           try {
             await navigator.clipboard.writeText(text);
@@ -362,7 +366,7 @@ const tabletShots = [
     </div>
 
     <h3 class="text-lg font-bold text-heading dark:text-white mb-4">Feature crops</h3>
-    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mb-12">
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mb-6">
       {
         webShots.map((s) => (
           <div class="rounded-xl border border-gray-200 dark:border-slate-700 bg-white dark:bg-slate-900 shadow-sm overflow-hidden flex flex-col">
@@ -392,7 +396,6 @@ const tabletShots = [
       }
     </div>
 
-    <h3 class="text-lg font-bold text-heading dark:text-white mb-4">Portrait crops</h3>
     <div class="grid grid-cols-1 sm:flex gap-6 max-w-3xl mx-auto">
       {
         portraitShots.map((s) => (
