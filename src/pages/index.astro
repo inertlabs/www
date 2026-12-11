@@ -28,6 +28,7 @@ import customTodos from '~/assets/img/screenshots/todos.png';
 import reminders from '~/assets/img/screenshots/reminders.png';
 
 import { APP_SIGNUP, APP_SIGNIN, IOS_STORE, ANDROID_STORE, PATREON, GITHUB, API_DOCS } from '~/links';
+import { LANGUAGES } from '~/languages';
 import { SITE, METADATA } from 'astrowind:config';
 
 const metadata = {
@@ -63,7 +64,7 @@ const faqs = [
   {
     title: 'Does Helium work wherever I study?',
     description:
-      'Yes. Helium works anywhere in the world, in English or Spanish, with formats for your region.',
+      `Yes. Helium works anywhere in the world, in ${new Intl.ListFormat('en', { type: 'disjunction' }).format(LANGUAGES)}, with formats for your region.`,
   },
   {
     title: 'What devices can I use Helium on?',

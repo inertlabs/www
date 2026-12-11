@@ -7,6 +7,7 @@ import Headline from '~/components/ui/Headline.astro';
 import Button from '~/components/ui/Button.astro';
 
 import { CONTACT_EMAIL } from '~/links';
+import { LANGUAGES } from '~/languages';
 
 const metadata = {
   title: 'Press Kit — Helium',
@@ -18,13 +19,15 @@ const facts = [
   { label: 'Founded', value: '2009' },
   { label: 'Originally', value: 'Get Organized (desktop)' },
   { label: 'Platforms', value: 'iOS, Android, Web' },
+  { label: 'Languages', value: LANGUAGES.join(', ') },
+  { label: 'Audience', value: 'Students at all levels' },
   { label: 'Pricing', value: 'Free, Patreon-supported' },
   { label: 'License', value: 'Apache 2.0 (open source)' },
-  { label: 'Audience', value: 'Students at all levels' },
+  { label: 'Publisher', value: 'Inert Labs, LLC' },
 ];
 
 const boilerplate =
-  'Helium is a free, open-source student planner that organizes color-coded classes, assignments, notes, and grades — with calculations that tell students their letter grades, GPA, and exactly what they need on the Final. Available on iOS, Android, and the web.';
+  "Helium is a free, open-source student planner for iOS, Android, and the web. It keeps color-coded classes, assignments, notes, and grades in one place, does the math, and then gets out of the way. Students see whether they're keeping pace, which classes need attention, their GPA, and exactly what they need on the final. It follows the schedules real schools run on, from A/B days to rotating cycles. A shared link puts a class's schedule and assignments in the planner of a classmate also taking it. Free and actively developed since 2009, with no ads and no paid upgrades.";
 
 const logos = [
   {
@@ -73,7 +76,6 @@ const webShots = [
   { title: 'Week View', file: '/press/screenshots/web/helium-web-week-view.png' },
   { title: 'Grades Dashboard', file: '/press/screenshots/web/helium-web-grades-dashboard.png' },
   { title: 'Grades Breakdown', file: '/press/screenshots/web/helium-web-grades-breakdown.png' },
-  { title: 'Grade Calculator', file: '/press/screenshots/web/helium-web-grade-calculator.png' },
   { title: 'Edit Note', file: '/press/screenshots/web/helium-web-edit-note.png' },
   { title: 'Notebook', file: '/press/screenshots/web/helium-web-notebook.png' },
   { title: 'Todos', file: '/press/screenshots/web/helium-web-todos.png' },
@@ -82,6 +84,19 @@ const webShots = [
   { title: 'Class Manager', file: '/press/screenshots/web/helium-web-class-manager.png' },
   { title: 'External Calendars', file: '/press/screenshots/web/helium-web-external-calendars.png' },
   { title: 'Resources', file: '/press/screenshots/web/helium-web-resources.png' },
+];
+
+const portraitShots = [
+  { title: 'Grade Calculator', file: '/press/screenshots/web/helium-web-grade-calculator-square.png', width: 1000, height: 1360 },
+  { title: 'Share Dialog', file: '/press/screenshots/web/helium-web-share-dialog.png', width: 1000, height: 1434 },
+  {
+    title: 'Share Import',
+    file: '/press/screenshots/web/helium-web-share-import.png',
+    width: 1000,
+    height: 1886,
+    frameWidth: 1360,
+    frameColor: '#f6fafe',
+  },
 ];
 
 const FULL_W = 2880;
@@ -347,7 +362,7 @@ const tabletShots = [
     </div>
 
     <h3 class="text-lg font-bold text-heading dark:text-white mb-4">Feature crops</h3>
-    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mb-12">
       {
         webShots.map((s) => (
           <div class="rounded-xl border border-gray-200 dark:border-slate-700 bg-white dark:bg-slate-900 shadow-sm overflow-hidden flex flex-col">
@@ -358,6 +373,46 @@ const tabletShots = [
                 width={WEB_W}
                 height={WEB_H}
                 class="w-full h-auto"
+                loading="lazy"
+              />
+            </a>
+            <div class="p-4 flex items-center justify-between">
+              <h4 class="font-semibold text-heading dark:text-white text-sm">{s.title}</h4>
+              <a
+                href={s.file}
+                download
+                class="inline-flex items-center gap-1 text-primary hover:underline text-sm font-semibold"
+              >
+                <Icon name="tabler:download" class="w-4 h-4" />
+                PNG
+              </a>
+            </div>
+          </div>
+        ))
+      }
+    </div>
+
+    <h3 class="text-lg font-bold text-heading dark:text-white mb-4">Portrait crops</h3>
+    <div class="grid grid-cols-1 sm:flex gap-6 max-w-3xl mx-auto">
+      {
+        portraitShots.map((s) => (
+          <div
+            class="min-w-0 rounded-xl border border-gray-200 dark:border-slate-700 bg-white dark:bg-slate-900 shadow-sm overflow-hidden flex flex-col"
+            style={`flex: ${(s.frameWidth ?? s.width) / s.height} 1 0%`}
+          >
+            <a
+              href={s.file}
+              download
+              class="flex justify-center"
+              style={s.frameColor && `background: ${s.frameColor}`}
+            >
+              <img
+                src={s.file}
+                alt={`Helium web app — ${s.title}`}
+                width={s.width}
+                height={s.height}
+                class="h-auto"
+                style={`width: ${(s.width / (s.frameWidth ?? s.width)) * 100}%`}
                 loading="lazy"
               />
             </a>
