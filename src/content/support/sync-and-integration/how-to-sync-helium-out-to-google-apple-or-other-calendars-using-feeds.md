@@ -6,8 +6,6 @@ publishedDate: 2026-05-19
 updatedDate: 2026-12-10
 ---
 
-## Overview
-
 You can share your Helium schedules with external calendar applications using Feeds, which provide standard iCal/ICS URLs for continuous synchronization.
 
 > **Note:** If you're looking to import data from other calendar applications into Helium, see [How to Sync Google, Apple, or Other Calendars into Helium Using External Calendars](/support/sync-and-integration/how-to-sync-google-apple-or-other-calendars-into-helium-using-external-calendars/).

@@ -6,8 +6,6 @@ publishedDate: 2026-05-19
 updatedDate: 2026-11-21
 ---
 
-## Overview
-
 Helium exposes a public REST API. Anything you can do in the iOS, Android, or web apps — view classes, add assignments, see grades, edit notes, run a bulk import — is also available via the API. The full schema and authentication reference live in our [API docs](https://api.heliumedu.com/docs/).
 
 Helium doesn't maintain official tooling or pre-built integrations, but the platform is open so you can build your own. Helium is also open source on [GitHub](https://github.com/inertlabs) — contributions are welcome, and if you build something with the API and want to share it, [let us know](/support/submit/).

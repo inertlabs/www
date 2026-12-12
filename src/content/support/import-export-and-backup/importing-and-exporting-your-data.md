@@ -6,8 +6,6 @@ publishedDate: 2026-05-19
 updatedDate: 2026-12-10
 ---
 
-## Overview
-
 Helium lets you export your data as a JSON file, which can be used to archive your data or transfer it to another Helium account.
 
 ## Exporting Your Data

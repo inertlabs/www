@@ -6,8 +6,6 @@ publishedDate: 2026-05-19
 updatedDate: 2026-11-30
 ---
 
-## Overview
-
 You can download your Helium calendar as an iCal/ICS file for a one-time import into another calendar app.
 
 > **Note:** A downloaded file is a snapshot and won't update. To keep another calendar app continuously in sync with Helium, use Feeds instead. See [How to Sync Helium out to Google, Apple, or Other Calendars Using Feeds](/support/sync-and-integration/how-to-sync-helium-out-to-google-apple-or-other-calendars-using-feeds/).

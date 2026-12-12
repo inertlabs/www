@@ -6,8 +6,6 @@ publishedDate: 2026-05-19
 updatedDate: 2026-12-10
 ---
 
-## Overview
-
 Helium backups contain nearly all of your account data, exported in JSON format.
 
 ## What's Included

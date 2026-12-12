@@ -6,8 +6,6 @@ publishedDate: 2026-12-03
 updatedDate: 2026-12-10
 ---
 
-## Overview
-
 Share a class, or a whole [term](/support/classes/setting-up-and-managing-classes/#terms), and anyone with the link can add their own copy of it to Helium: its schedules, categories, assignments and due dates, days off, grade scale, teacher, and the resources it uses.
 
 It's shared without sensitive data (grades, completion, priorities, notes, reminders, attachments).
