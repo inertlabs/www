@@ -31,7 +31,9 @@ Click the widget to scroll to and expand the first at-risk class in the list bel
   * **Work** — the percentage of assignments completed in the current term
   * **Time** — the percentage of the term's date range that has elapsed
 
-A status badge of _Ahead_, _On Track_, or _Behind_ compares the two. The status stays _On Track_ while your work is within the on-track tolerance of the time elapsed, in either direction. Before the term starts with nothing completed yet, or while the term has no assignments, the badge reads _Warming Up_. Once the term is over and all your work is complete, it reads _All Done_.
+A status badge of _Ahead_, _On Track_, or _Behind_ compares the two. The status stays _On Track_ while your work is within the on-track tolerance of the time elapsed, in either direction. Before the term starts with nothing completed yet, or while the term has no assignments, the badge reads _Warming Up_. Once all your work is complete, it reads _All Done_.
+
+A _Behind_ badge is yellow, and turns red once your completed work falls below your at-risk threshold's share of the work expected by now (with an 80% threshold, under 80% of the expected work).
 
 ### Adjusting the On-Track Tolerance
 
