@@ -3,7 +3,7 @@ title: Grade Calculator
 description: "Use Helium's Grade Calculator to project your overall grade or term GPA with hypothetical scores, or find out exactly what you need on a final assignment to hit your target."
 category: grades-and-progress
 publishedDate: 2026-05-19
-updatedDate: 2026-12-10
+updatedDate: 2026-12-16
 ---
 
 ## How to Open the Grade Calculator
@@ -30,7 +30,7 @@ Each ungraded assignment appears as a row with a slider and a percentage. Drag t
 
 ### Default Slider Positions
 
-Each slider starts where your grades stand now: in a weighted class, its category's average, or your current class grade when nothing in the category is graded yet. In a class without category weights, every slider starts at your current class grade. Left untouched, the projected grade is your current grade. Before anything in the class is graded, sliders start at 100%.
+Each slider starts where your grades stand now. In a weighted class, that's its category's average, or your current class grade when nothing in the category is graded yet. In a class without category weights, every slider starts at your current class grade. Left untouched, the projected grade is your current grade. Before anything in the class is graded, sliders start at 100%.
 
 ### Projected Grade Indicator
 
@@ -47,7 +47,7 @@ Click **Reset** to restore all sliders to their starting positions.
 
 ### How the Projection Works
 
-For weighted classes, each category's hypothetical grade averages your existing graded points with the hypothetical scores, then applies the category's weight. For non-weighted classes, raw points are summed across all assignments. In weighted classes, categories with no **Weight** are excluded, since they do not count toward your grade.
+For weighted classes, each category's hypothetical grade averages your existing graded points with the hypothetical scores, then applies the category's weight. For non-weighted classes, raw points are summed across all assignments. In both, each assignment that isn't graded yet counts as worth 100 points. In weighted classes, categories with no **Weight** are excluded, since they do not count toward your grade.
 
 ---
 
@@ -59,9 +59,9 @@ It assumes the rest of your ungraded work scores where your grades stand now, th
 
 ### Requirements
 
-This tab unlocks when a category has **exactly one assignment left to grade**. If no categories meet this requirement, the tab shows a "Come back later" message. In weighted classes, categories with no **Weight** are excluded, since they do not count toward your grade.
+This tab unlocks when a category has **exactly one assignment left to grade**, which counts as worth 100 points. If no categories meet this requirement, the tab shows a "Come back later" message. In weighted classes, categories with no **Weight** are excluded, since they do not count toward your grade.
 
-For classes without category weights, the tab works from total points instead: it unlocks when the class has at least one ungraded assignment, and you select one of those assignments rather than a category.
+For classes without category weights, the tab works from total points instead. It unlocks when the class has at least one ungraded assignment, and you select one of those assignments rather than a category. Your other ungraded assignments each count as worth 100 points.
 
 ### Steps
 
@@ -71,7 +71,7 @@ For classes without category weights, the tab works from total points instead: i
 
 The result will tell you one of the following:
 
-  * **You need X%** (and the points it takes, when the assignment isn't out of 100) on that remaining assignment to reach your target
+  * **You need X%** on that remaining assignment to reach your target
   * **You'll reach your target even with 0%** on that remaining assignment
   * **You would need to score X%** (over 100%) — adjust your target grade
 

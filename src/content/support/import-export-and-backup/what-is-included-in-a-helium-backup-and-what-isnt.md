@@ -31,7 +31,7 @@ Helium backups contain nearly all of your account data, exported in JSON format.
 ## Related Articles
 
   * [Importing & Exporting Your Data](/support/import-export-and-backup/importing-and-exporting-your-data/)
-  * [How to Export Data to an iCal/ICS File](/support/sync-and-integration/how-to-export-data-to-an-icalics-file/)
+  * [How to Export Your Calendar to an ICS File](/support/sync-and-integration/how-to-export-your-calendar-to-an-ics-file/)
   * [Printing & Exporting to PDF or CSV](/support/import-export-and-backup/printing-and-exporting-to-pdf-or-csv/)
   * [Sharing Classes](/support/classes/sharing-classes/)
   * [Re-Importing the "Example Schedule"](/support/import-export-and-backup/re-importing-the-example-schedule/)

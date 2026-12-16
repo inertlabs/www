@@ -31,6 +31,8 @@ export const redirects: Record<string, string> = {
     '/support/notebook/using-the-notebook-linked-and-standalone-notes/',
   '/support/calendar-and-schedule/adding-non-academic-events-to-the-planner':
     '/support/calendar-and-schedule/adding-assignments-and-events/',
+  '/support/sync-and-integration/how-to-export-data-to-an-icalics-file':
+    '/support/sync-and-integration/how-to-export-your-calendar-to-an-ics-file/',
   // Alias paths, maintained for old backlinks
   '/support/getting-started/what-is-the-new-helium': '/support/',
   // Alias paths, redirected to their current pages in the app

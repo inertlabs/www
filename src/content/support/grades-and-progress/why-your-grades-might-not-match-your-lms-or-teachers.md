@@ -37,6 +37,7 @@ If attendance is graded:
 
 ## Related Articles
 
+  * [How to Bring Your Canvas, Blackboard, or Other LMS Calendar into Helium](/support/sync-and-integration/how-to-bring-your-canvas-blackboard-or-other-lms-calendar-into-helium/)
   * [How Helium Calculates Your Grades](/support/grades-and-progress/how-helium-calculates-your-grades/)
   * [Setting Up Weighted Grading & Assignment Categories](/support/grades-and-progress/setting-up-weighted-grading-assignment-categories/)
   * [Why Your Grade Graph Shows Sudden Drops or Spikes](/support/grades-and-progress/why-your-grade-graph-shows-sudden-drops-or-spikes/)

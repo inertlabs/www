@@ -3,7 +3,7 @@ title: Where to Start with Helium
 description: "Set up Helium for a new term step by step, or let an AI assistant set it up from your syllabi — two ways to get started."
 category: getting-started
 publishedDate: 2026-05-19
-updatedDate: 2026-12-11
+updatedDate: 2026-12-16
 ---
 
 There are two ways to set up Helium for a new [term](/support/classes/setting-up-and-managing-classes/#terms). Pick whichever fits how you like to work — both end with the same well-organized planner.
@@ -17,14 +17,14 @@ There are two ways to set up Helium for a new [term](/support/classes/setting-up
 
 Each step below has a one-line summary and a link to the full article in the relevant category. If you already have an account and the app installed, skip straight to step 2.
 
-  1. **Install Helium and sign in.** Available on iOS, Android, and the web — see [Getting the Helium App (iOS, Android, and Web)](/support/getting-started/getting-the-helium-app-ios-android-and-web/).
-  2. **Add your term.** In Helium, your academic life is organized around **Terms** (e.g., "Fall 2026") and **Classes** within them. Open [**Classes**](https://app.heliumedu.com/classes), add a term, and set its start and end dates — see [Setting Up and Managing Classes](/support/classes/setting-up-and-managing-classes/).
-  3. **Add your first class and its schedule.** Inside the term, add a class with a title, color, and weekly meeting times — the same article also covers the **Details** and **Schedules** tabs.
-  4. **Set up grading categories.** Needed only if your syllabus uses weights (e.g., Homework 20%, Exams 50%, Participation 30%) — see [Setting Up Weighted Grading & Assignment Categories](/support/grades-and-progress/setting-up-weighted-grading-assignment-categories/).
-  5. **Add an assignment and a reminder.** Open the [**Planner**](https://app.heliumedu.com/planner), add an assignment to the class, and attach a push or email reminder — see [Setting Up and Managing Reminders](/support/reminders-and-notifications/setting-up-and-managing-reminders/). Assignments belong to a class, so steps 2 and 3 have to come first — with no classes, Planner items can only be created as Events.
-  6. **Pick the Planner view that suits you.** Month, Week, 3-Day, Day, Agenda, or Todos — set the one you want as your default in [**Settings → Preferences**](https://app.heliumedu.com/settings/preferences). See [Planner Views, and Changing Your Default](/support/calendar-and-schedule/planner-views-and-changing-your-default/).
+  1. **Install Helium and sign in.** Available on iOS, Android, and the web. See [Getting the Helium App (iOS, Android, and Web)](/support/getting-started/getting-the-helium-app-ios-android-and-web/).
+  2. **Add your term.** In Helium, your academic life is organized around **Terms** (e.g., "Fall 2026") and **Classes** within them. Open [**Classes**](https://app.heliumedu.com/classes), add a term, and set its start and end dates. See [Setting Up and Managing Classes](/support/classes/setting-up-and-managing-classes/).
+  3. **Add your first class and its schedule.** Inside the term, add a class with a title, color, and weekly meeting times. The same article also covers the **Details** and **Schedules** tabs.
+  4. **Set up grading categories.** Needed only if your syllabus uses weights (e.g., Homework 20%, Exams 50%, Participation 30%). See [Setting Up Weighted Grading & Assignment Categories](/support/grades-and-progress/setting-up-weighted-grading-assignment-categories/).
+  5. **Add an assignment and a reminder.** Open the [**Planner**](https://app.heliumedu.com/planner), add an assignment to the class, and attach a push or email reminder. See [Setting Up and Managing Reminders](/support/reminders-and-notifications/setting-up-and-managing-reminders/). Assignments belong to a class, so steps 2 and 3 have to come first. With no classes, Planner items can only be created as Events.
+  6. **Pick the Planner view that suits you.** Choose from Month, Week, 3-Day, Day, Agenda, or Todos, and set the one you want as your default in [**Settings → Preferences**](https://app.heliumedu.com/settings/preferences). See [Planner Views, and Changing Your Default](/support/calendar-and-schedule/planner-views-and-changing-your-default/).
 
-That's the minimum to get a usable term in Helium. Bring outside calendars in with **External Calendars**, or send Helium out to other apps with **Feeds** — see [Sync & Integration](/support/sync-and-integration/) when you're ready.
+That's the minimum to get a usable term in Helium. Bring outside calendars in with **External Calendars**, or send Helium out to other apps with **Feeds** — see [Sync & Integration](/support/sync-and-integration/) when you're ready. To bring in your LMS's calendar, see [How to Bring Your Canvas, Blackboard, or Other LMS Calendar into Helium](/support/sync-and-integration/how-to-bring-your-canvas-blackboard-or-other-lms-calendar-into-helium/).
 
 ## Use AI as a Scheduling Assistant
 
@@ -33,7 +33,7 @@ Use an AI assistant to set up and keep track of your schedule. Give it your syll
   * [**Connect your AI assistant**](#connect-your-ai-assistant) to Helium. It imports the term for you, and answers questions about your planner afterward.
   * [**Use a prompt**](#use-a-prompt-instead) with any AI assistant. It produces an import file, and you upload that file to Helium yourself.
 
-Either way, nothing already in your account is changed or overwritten: a term imports as a new one alongside what you already have, and a syllabus that arrives later adds its class to that term. When an import finishes, spot-check the result: the term's dates, class colors and meeting times, category weights matching your syllabus, and a sample assignment's due date. Adjust anything directly in Helium. To start over, delete the imported term and import again.
+Either way, nothing already in your account is changed or overwritten. A term imports as a new one alongside what you already have, and a syllabus that arrives later adds its class to that term. When an import finishes, spot-check the result: the term's dates, class colors and meeting times, category weights matching your syllabus, and a sample assignment's due date. Adjust anything directly in Helium. To start over, delete the imported term and import again.
 
 ### Connect Your AI Assistant
 
@@ -104,6 +104,7 @@ You never call the Helium API and never see the user's password, token, or accou
 
 ## Related Articles
 
+  * [How to Bring Your Canvas, Blackboard, or Other LMS Calendar into Helium](/support/sync-and-integration/how-to-bring-your-canvas-blackboard-or-other-lms-calendar-into-helium/)
   * [Getting the Helium App (iOS, Android, and Web)](/support/getting-started/getting-the-helium-app-ios-android-and-web/)
   * [Setting Up and Managing Classes](/support/classes/setting-up-and-managing-classes/)
   * [Setting Up Weighted Grading & Assignment Categories](/support/grades-and-progress/setting-up-weighted-grading-assignment-categories/)

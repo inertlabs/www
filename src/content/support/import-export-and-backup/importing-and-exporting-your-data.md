@@ -40,6 +40,8 @@ A calendar only carries your schedule and due dates, so imported assignments sta
 
 > **Note:** A single `.ics` file imports into one place. If yours covers several classes, [connect your AI assistant](/support/getting-started/where-to-start-with-helium/#connect-your-ai-assistant) and it can sort the calendar into the right classes.
 
+To keep a calendar in sync instead, add it as an [External Calendar](/support/sync-and-integration/how-to-sync-google-apple-or-other-calendars-into-helium-using-external-calendars/). For your LMS's calendar, see [How to Bring Your Canvas, Blackboard, or Other LMS Calendar into Helium](/support/sync-and-integration/how-to-bring-your-canvas-blackboard-or-other-lms-calendar-into-helium/).
+
 ## Sharing a Class
 
 To give others a copy of a class or term without sensitive data (grades, completion, priorities, notes, reminders, attachments), share it with a link or a file instead of a backup. See [Sharing Classes](/support/classes/sharing-classes/).
@@ -56,6 +58,8 @@ Imports use the same JSON format as exports. To have your syllabi imported for y
 
 ## Related Articles
 
+  * [How to Bring Your Canvas, Blackboard, or Other LMS Calendar into Helium](/support/sync-and-integration/how-to-bring-your-canvas-blackboard-or-other-lms-calendar-into-helium/)
+  * [How to Sync Google, Apple, or Other Calendars into Helium Using External Calendars](/support/sync-and-integration/how-to-sync-google-apple-or-other-calendars-into-helium-using-external-calendars/)
   * [Switching from iStudiez Pro to Helium](/support/import-export-and-backup/switching-from-istudiez-pro-to-helium/)
   * [Switching from myHomework to Helium](/support/import-export-and-backup/switching-from-myhomework-to-helium/)
   * [Sharing Classes](/support/classes/sharing-classes/)

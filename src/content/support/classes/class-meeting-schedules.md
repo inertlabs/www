@@ -1,12 +1,12 @@
 ---
 title: Class Meeting Schedules
-description: "Give a class one or more meeting schedules — including rotating A/B and cycle-day patterns and schedules that run for only part of the term — so your Planner reflects exactly when class meets."
+description: "Give a class one or more meeting schedules, including rotating A/B and cycle-day patterns and schedules that run for only part of the term, so your Planner reflects exactly when class meets."
 category: classes
 publishedDate: 2026-08-10
-updatedDate: 2026-11-29
+updatedDate: 2026-12-16
 ---
 
-Each class in Helium can have one or more **schedules**. A schedule is a meeting pattern — the days and times a class meets — and Helium uses it to generate recurring **Class Schedule** items on your Planner for every occurrence within the class's date range.
+Each class in Helium can have one or more **schedules**. A schedule is the days and times a class meets, and Helium uses it to generate recurring **Class Schedule** items on your Planner for every occurrence within the class's date range.
 
 Most classes need just one simple weekly schedule. But a class can also have several schedules at once (a lecture plus a separate lab), follow a rotating pattern (A/B days or a fixed-length cycle), or have a schedule that runs for only part of the term.
 
@@ -38,7 +38,7 @@ If your school runs a rotating schedule — A/B days, a fixed-length day cycle, 
 
 ### Day Cycles
 
-A day cycle rotates through a fixed sequence of school days — labeled **A Day**/**B Day** for the A/B option, or **Day 1**, **Day 2**, and so on for the numbered cycles — advancing one cycle day per school day, independent of the calendar week.
+A day cycle rotates through a fixed sequence of school days, labeled **A Day**/**B Day** for the A/B option, or **Day 1**, **Day 2**, and so on for the numbered cycles. It advances one cycle day per school day, independent of the calendar week.
 
   1. Select **A/B Day**, **6-Day Cycle**, **7-Day Cycle**, **8-Day Cycle**, or **10-Day Cycle** from the **Rotation** dropdown
   2. For each cycle day (**A Day**/**B Day**, or **Day 1**, **Day 2**, …, depending on the option selected), toggle whether the class meets and set its **Start** and **End** times
@@ -63,7 +63,7 @@ If your "A" and "B" weeks have _different_ day patterns, set up a separate sched
 
 ## Limiting a Schedule to Part of the Term
 
-By default a schedule runs for the class's whole date range. To limit one schedule to a shorter window — for example, a lab that only meets during the first six weeks — give that schedule its own dates:
+By default a schedule runs for the class's whole date range. To limit one schedule to a shorter window, like a lab that only meets during the first six weeks, give that schedule its own dates:
 
   1. In the schedule editor, find **Class Dates**
   2. Turn on **Custom range**
@@ -73,7 +73,7 @@ Only this schedule is affected; the rest of the class keeps its normal date rang
 
 > **Note:** To make an _entire class_ start late or end early, set the class's own **From / To** on the **Details** tab instead. Use **Custom range** here only when one schedule needs a shorter window while the rest of the class keeps meeting.
 
-You can combine a custom range with a rotation — for example, a lab that meets only on "B" weeks _and_ only during the first eight weeks of term: set up the Week A/B rotation, then turn on **Custom range** and set the window to those eight weeks.
+You can combine a custom range with a rotation, like a lab that meets only on "B" weeks _and_ only during the first eight weeks of term. Set up the Week A/B rotation, then turn on **Custom range** and set the window to those eight weeks.
 
 ## Where Schedules Appear
 
