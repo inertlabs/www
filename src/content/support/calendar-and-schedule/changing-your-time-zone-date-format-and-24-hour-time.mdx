@@ -1,16 +1,18 @@
 ---
 title: Changing Your Language, Time Zone, Date Format, and 24-Hour Time
-description: "Use Helium in English or Spanish, set your time zone, switch to 24-hour time, show the day before the month, and start your week on Monday."
+description: "Use Helium in your language, set your time zone, switch to 24-hour time, show the day before the month, and start your week on Monday."
 category: calendar-and-schedule
 publishedDate: 2026-11-04
-updatedDate: 2026-11-29
+updatedDate: 2026-12-18
 ---
+
+import { LANGUAGES } from '~/languages';
 
 Helium sets your language, time zone, formats, and first day of the week from your device when you sign up. Change them in [**Settings → Preferences**](https://app.heliumedu.com/settings/preferences), then click **Save**. Your preferences apply on all your devices.
 
 ## Language
 
-Under **General**, choose **English** or **Español** from **Language**. Helium shows the app in that language and uses it for your emails, reminders, notifications, home screen widget, and **Feeds**. What you enter, like class names and notes, stays as you typed it.
+Helium is available in {new Intl.ListFormat('en', { type: 'disjunction' }).format(LANGUAGES)}. Under **General**, choose your language from **Language**. Helium shows the app in that language and uses it for your emails, reminders, notifications, home screen widget, and **Feeds**. What you enter, like class names and notes, stays as you typed it.
 
 If none of your device's languages are ones Helium offers, Helium starts in English.
 
