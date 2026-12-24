@@ -3,7 +3,7 @@ title: Understanding the Grades Dashboard
 description: "What the widgets on your Helium Grades dashboard are showing you — your overall grade and GPA, at-risk classes, progress vs. pace, ungraded work, and grade trends."
 category: grades-and-progress
 publishedDate: 2026-05-19
-updatedDate: 2026-12-10
+updatedDate: 2026-12-24
 ---
 
 The Grades dashboard surfaces four summary widgets — **Overall Grade**, **Progress vs. Pace**, **At-Risk Classes**, and **Pending Impact** — at the top of the page, followed by a grade trend graph and a per-class breakdown.
@@ -45,7 +45,7 @@ The same tolerance sets how far above your at-risk threshold the **Overall Grade
 
 ## Pending Impact
 
-**Pending Impact** shows the total number of ungraded assignments in the current term. The first badge with the class name shows the total number in that class, and the second badge below it shows the single assignment in that class that will have the most impact on your overall grade, marked with a lightning bolt. In a class without category weights, it's the one due earliest. When more than one class has ungraded work, click the first badge to cycle through the others.
+**Pending Impact** shows the total number of ungraded assignments in the current term. The first badge with the class name shows the total number in that class, and the second badge below it shows the single assignment in that class that will have the most impact on your overall grade, marked with a lightning bolt. In a class without category weights, it's the one worth the most points, or the one due earliest when they're worth the same. When more than one class has ungraded work, click the first badge to cycle through the others.
 
 ## Grade Trend Graph
 

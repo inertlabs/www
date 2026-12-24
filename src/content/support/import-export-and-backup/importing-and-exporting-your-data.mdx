@@ -3,8 +3,10 @@ title: Importing & Exporting Your Data
 description: "Import and export your Helium data to back up, restore, or transfer your schedule between accounts."
 category: import-export-and-backup
 publishedDate: 2026-05-19
-updatedDate: 2026-12-10
+updatedDate: 2026-12-25
 ---
+
+import { MAX_IMPORT_ASSIGNMENTS, MAX_IMPORT_EVENTS, MAX_OCCURRENCES } from '~/platformConstants';
 
 Helium lets you export your data as a JSON file, which can be used to archive your data or transfer it to another Helium account.
 
@@ -36,11 +38,26 @@ You can also import a calendar (`.ics`) file — for example, one exported from 
      * **Import as Events** — each entry is added to your Planner as an Event, not tied to a class
   4. Click **Import**
 
-A calendar only carries your schedule and due dates, so imported assignments start out ungraded and uncategorized — you can fill those in as the term goes on. A repeating entry becomes a [repeating assignment](/support/calendar-and-schedule/repeating-assignments-and-events/) that runs through the class's end date (or the entry's own end), or a repeating event when imported as Events. If a repeating assignment would have more than 366 occurrences, the import stops and Helium tells you which entry repeats too many times.
+A calendar only carries your schedule and due dates, so imported assignments start out ungraded and uncategorized — you can fill those in as the term goes on. A repeating entry becomes a [repeating assignment](/support/calendar-and-schedule/repeating-assignments-and-events/) that runs through the class's end date (or the entry's own end), or a repeating event when imported as Events. If a repeating assignment would have more than {MAX_OCCURRENCES} occurrences, the import stops and Helium tells you which entry repeats too many times.
 
 > **Note:** A single `.ics` file imports into one place. If yours covers several classes, [connect your AI assistant](/support/getting-started/where-to-start-with-helium/#connect-your-ai-assistant) and it can sort the calendar into the right classes.
 
 To keep a calendar in sync instead, add it as an [External Calendar](/support/sync-and-integration/how-to-sync-google-apple-or-other-calendars-into-helium-using-external-calendars/). For your LMS's calendar, see [How to Bring Your Canvas, Blackboard, or Other LMS Calendar into Helium](/support/sync-and-integration/how-to-bring-your-canvas-blackboard-or-other-lms-calendar-into-helium/).
+
+## Import Limits
+
+One import can have up to:
+
+  * **{MAX_IMPORT_ASSIGNMENTS.toLocaleString('en-US')} assignments**
+  * **{MAX_IMPORT_EVENTS.toLocaleString('en-US')} events**
+
+A repeating assignment or event counts once. If your file is over a limit, nothing is imported, and Helium tells you how many it has.
+
+If you're importing a calendar as Events and it's over the limit, add it as an [External Calendar](/support/sync-and-integration/how-to-sync-google-apple-or-other-calendars-into-helium-using-external-calendars/) instead. An export from Google Calendar or another calendar app often includes years of past events, and an External Calendar shows them beside your schedule and stays in sync.
+
+If you're importing a calendar into a class and it's over the limit, it probably covers several classes. [Connect your AI assistant](/support/getting-started/where-to-start-with-helium/#connect-your-ai-assistant) and it can sort the calendar into the right ones.
+
+If a backup is over the limit, don't split the file. [Contact support](/support/) and we'll help you import it.
 
 ## Sharing a Class
 

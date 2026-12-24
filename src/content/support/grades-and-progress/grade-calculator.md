@@ -3,7 +3,7 @@ title: Grade Calculator
 description: "Use Helium's Grade Calculator to project your overall grade or term GPA with hypothetical scores, or find out exactly what you need on a final assignment to hit your target."
 category: grades-and-progress
 publishedDate: 2026-05-19
-updatedDate: 2026-12-16
+updatedDate: 2026-12-24
 ---
 
 ## How to Open the Grade Calculator
@@ -47,7 +47,9 @@ Click **Reset** to restore all sliders to their starting positions.
 
 ### How the Projection Works
 
-For weighted classes, each category's hypothetical grade averages your existing graded points with the hypothetical scores, then applies the category's weight. For non-weighted classes, raw points are summed across all assignments. In both, each assignment that isn't graded yet counts as worth 100 points. In weighted classes, categories with no **Weight** are excluded, since they do not count toward your grade.
+For weighted classes, each category's hypothetical grade averages your existing graded points with the hypothetical scores, then applies the category's weight. Each assignment that isn't graded yet counts for what it's worth, which is 100 points until you [change it](/support/calendar-and-schedule/adding-assignments-and-events/#setting-what-an-assignment-is-worth). Categories with no **Weight** are excluded, since they do not count toward your grade.
+
+For classes without category weights, raw points are summed across all assignments. Each assignment that isn't graded yet counts for what it's worth, which is 100 points until you [change it](/support/calendar-and-schedule/adding-assignments-and-events/#setting-what-an-assignment-is-worth).
 
 ---
 
@@ -59,9 +61,9 @@ It assumes the rest of your ungraded work scores where your grades stand now, th
 
 ### Requirements
 
-This tab unlocks when a category has **exactly one assignment left to grade**, which counts as worth 100 points. If no categories meet this requirement, the tab shows a "Come back later" message. In weighted classes, categories with no **Weight** are excluded, since they do not count toward your grade.
+This tab unlocks when a category has **exactly one assignment left to grade**, which counts for what it's worth, 100 points until you change it. If no categories meet this requirement, the tab shows a "Come back later" message. In weighted classes, categories with no **Weight** are excluded, since they do not count toward your grade.
 
-For classes without category weights, the tab works from total points instead. It unlocks when the class has at least one ungraded assignment, and you select one of those assignments rather than a category. Your other ungraded assignments each count as worth 100 points.
+For classes without category weights, the tab works from total points instead. It unlocks when the class has at least one ungraded assignment, and you select one of those assignments rather than a category. Each ungraded assignment counts for what it's worth, which is 100 points until you change it, and the ones worth the most are listed first.
 
 ### Steps
 

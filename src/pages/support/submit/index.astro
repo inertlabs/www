@@ -6,6 +6,7 @@ import WidgetWrapper from '~/components/ui/WidgetWrapper.astro';
 import SupportSearch from '~/components/support/SupportSearch.astro';
 
 import { API_HOST, API_SUPPORT_CONTACT, API_SUPPORT_FORM_TOKEN } from '~/links';
+import { MAX_UPLOAD_BYTES } from '~/platformConstants';
 
 const metadata = {
   title: 'Submit a Ticket — Helium Support',
@@ -16,8 +17,6 @@ const metadata = {
 const CATEGORIES = ['Bug Report', 'Feature Request', 'Account Issue'];
 
 const API_INFO = `${API_HOST}/info/`;
-
-const FALLBACK_MAX_UPLOAD_BYTES = 10485760;
 ---
 
 <Layout metadata={metadata}>
@@ -42,7 +41,7 @@ const FALLBACK_MAX_UPLOAD_BYTES = 10485760;
       data-endpoint={API_SUPPORT_CONTACT}
       data-info-endpoint={API_INFO}
       data-token-endpoint={API_SUPPORT_FORM_TOKEN}
-      data-max-bytes={FALLBACK_MAX_UPLOAD_BYTES}
+      data-max-bytes={MAX_UPLOAD_BYTES}
       enctype="multipart/form-data"
       novalidate
       class="rounded-xl border border-gray-200 dark:border-slate-700 bg-white dark:bg-slate-900 shadow-sm p-6 md:p-8 space-y-6"
@@ -120,7 +119,7 @@ const FALLBACK_MAX_UPLOAD_BYTES = 10485760;
           multiple
           class="w-full text-sm text-muted file:mr-4 file:py-2 file:px-4 file:rounded-md file:border-0 file:text-sm file:font-semibold file:bg-primary/10 file:text-primary hover:file:bg-primary/20 cursor-pointer"
         />
-        <p id="form-attachment-hint" class="mt-1 text-xs text-muted">Optional. Screenshots help. Max 10&nbsp;MB per file.</p>
+        <p id="form-attachment-hint" class="mt-1 text-xs text-muted">Optional. Screenshots help. Max {MAX_UPLOAD_BYTES / (1024 * 1024)}&nbsp;MB per file.</p>
       </div>
 
       <div id="form-error" class="hidden rounded-lg border border-red-300 bg-red-50 dark:bg-red-900/20 dark:border-red-700 text-red-700 dark:text-red-300 text-sm px-4 py-3"></div>

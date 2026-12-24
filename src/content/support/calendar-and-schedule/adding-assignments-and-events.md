@@ -3,7 +3,7 @@ title: Adding Assignments and Events
 description: "Add assignments for your classes and events like study sessions or appointments to your Helium Planner, and how the two differ."
 category: calendar-and-schedule
 publishedDate: 2026-05-19
-updatedDate: 2026-11-29
+updatedDate: 2026-12-24
 ---
 
 Your Planner holds two kinds of items:
@@ -24,9 +24,13 @@ If the class uses weighted grading, choose the assignment's **Category**. See [S
 
 To have an item repeat, like a weekly study group, see [Repeating Assignments and Events](/support/calendar-and-schedule/repeating-assignments-and-events/).
 
+## Setting What an Assignment Is Worth
+
+In a class without category weights, the grade field next to **Complete** shows what an assignment is worth, starting at `/100`. Change the number after the slash to match your syllabus, like `/150`, before the assignment is graded, so the [Grade Calculator](/support/grades-and-progress/grade-calculator/) counts it for what it's worth.
+
 ## Completing and Grading Assignments
 
-Check **Complete** when you've finished an assignment, and the **Grade** field appears. Enter a score like 18/20, or a number like 90 for a percentage. See [How Helium Calculates Your Grades](/support/grades-and-progress/how-helium-calculates-your-grades/) for what counts toward your grade.
+Check **Complete** when you've finished an assignment, and enter your score in the grade field. A number counts against what the assignment is worth: 135 on an assignment worth 150 is saved as 135/150. You can also enter a score like 18/20, or a percentage like 90%. See [How Helium Calculates Your Grades](/support/grades-and-progress/how-helium-calculates-your-grades/) for what counts toward your grade.
 
 In a class with category weights, an assignment in a category with no weight doesn't take a grade.
 

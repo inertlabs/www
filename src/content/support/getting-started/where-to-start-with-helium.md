@@ -3,7 +3,7 @@ title: Where to Start with Helium
 description: "Set up Helium for a new term step by step, or let an AI assistant set it up from your syllabi — two ways to get started."
 category: getting-started
 publishedDate: 2026-05-19
-updatedDate: 2026-12-16
+updatedDate: 2026-12-24
 ---
 
 There are two ways to set up Helium for a new [term](/support/classes/setting-up-and-managing-classes/#terms). Pick whichever fits how you like to work — both end with the same well-organized planner.
@@ -79,7 +79,7 @@ After reading the sections above in full, tell the user you're ready and ask the
 
 Ask whether the term is already in Helium. If it is, the file adds classes to it: still produce a complete file, and tell the user to pick that term under Import into when they upload it, so Helium adds the file's classes to that term instead of creating a new one. Keep asking for more syllabi or `.ics` files until the user says that's everything for the term.
 
-Then interview the user about anything the syllabi do not make explicit. The principle is no assumptions — the docs decide Helium's shape; the user decides what their syllabi, school, and schedule mean. If something could be read more than one way, ask. And if you still can't confirm a value after asking — for any reason, on any side — leave the field (or the whole item) off rather than inventing one. Omission is always safer than invention. The exception is a field the docs mark as required, where the docs give the value to use when it's unknown: `"0.00"` for a course's `credits`, and `"-1/100"` (ungraded) for an assignment's `current_grade`. Common things student syllabi leave ambiguous, and that you should ask about whenever they aren't clearly stated:
+Then interview the user about anything the syllabi do not make explicit. The principle is no assumptions — the docs decide Helium's shape; the user decides what their syllabi, school, and schedule mean. If something could be read more than one way, ask. And if you still can't confirm a value after asking — for any reason, on any side — leave the field (or the whole item) off rather than inventing one. Omission is always safer than invention. The exception is a field the docs mark as required, where the docs give the value to use when it's unknown: `"0.00"` for a course's `credits`, and `"-1/100"` (ungraded, points unknown) for an assignment's `current_grade`. Common things student syllabi leave ambiguous, and that you should ask about whenever they aren't clearly stated:
 
   - The time zone set in the user's Helium account (Settings → Preferences), as an IANA name (e.g., America/Los_Angeles). If they don't know it, ask where they are and work out the name
   - Term start and end dates, and days with no class (holidays, breaks)
@@ -90,7 +90,7 @@ Then interview the user about anything the syllabi do not make explicit. The pri
   - Days and times when a class meets at different times on different days, or on a rotating schedule (A/B weeks, A/B days)
   - The days and last date of recurring work, like weekly problem sets, when the syllabus doesn't list its dates — then make it one assignment with a `recurrence_rule` (see Homework's `recurrence_rule` in the docs) rather than one per date
   - Time-of-day for assignments that say only "due in class" or "due that week"
-  - Grading scheme — weighted categories with their weights, or total-points
+  - Grading scheme — weighted categories with their weights, or total-points, and in a total-points course, what each assignment is worth: its `current_grade` is then `"-1/<possible>"` (e.g., `"-1/150"`)
   - Textbooks, software, supplies, and links (e.g., the school's learning platform, a publisher's homework site) each course uses, including ones the syllabus doesn't list, whether the user already has them, and which assignments use them — as `resource_groups` and `resources`, linked to their courses and assignments
   - Anything else in the syllabi that could be read more than one way
 
