@@ -1,0 +1,5 @@
+Contact: https://github.com/inertlabs/platform/security/advisories/new
+Expires: 2027-12-01T00:00:00.000Z
+Policy: https://github.com/inertlabs/platform/security/policy
+Preferred-Languages: en
+Canonical: https://www.heliumedu.com/.well-known/security.txt
